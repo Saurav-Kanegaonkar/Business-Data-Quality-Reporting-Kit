@@ -1,0 +1,49 @@
+query_id,report_id,report_name,test_name,dimension,sql_pattern,rows_tested,exceptions_found,pass_rate,review_status
+SQL011,REP001,Weekly revenue pulse,Row count reconciliation,Reconciliation,count(*) by business_date,156379,113,0.9993,Ready for dashboard refresh
+SQL012,REP001,Weekly revenue pulse,Duplicate key scan,Uniqueness,group by business_key having count(*) > 1,121058,191,0.9984,Needs analyst review
+SQL013,REP001,Weekly revenue pulse,Null required fields,Completeness,sum(case when required_field is null then 1 end),106733,237,0.9978,Needs analyst review
+SQL014,REP001,Weekly revenue pulse,Date freshness check,Timeliness,max(updated_at) compared with refresh SLA,158495,265,0.9983,Needs analyst review
+SQL015,REP001,Weekly revenue pulse,Join coverage test,Validity,left join to required dimension and count missing matches,94631,12,0.9999,Ready for dashboard refresh
+SQL016,REP001,Weekly revenue pulse,Metric definition check,Definition,case logic compared with documented metric rule,130755,53,0.9996,Ready for dashboard refresh
+SQL021,REP002,Sales pipeline coverage,Row count reconciliation,Reconciliation,count(*) by business_date,81645,212,0.9974,Needs analyst review
+SQL022,REP002,Sales pipeline coverage,Duplicate key scan,Uniqueness,group by business_key having count(*) > 1,26706,59,0.9978,Ready for dashboard refresh
+SQL023,REP002,Sales pipeline coverage,Null required fields,Completeness,sum(case when required_field is null then 1 end),41339,178,0.9957,Needs analyst review
+SQL024,REP002,Sales pipeline coverage,Date freshness check,Timeliness,max(updated_at) compared with refresh SLA,85960,204,0.9976,Needs analyst review
+SQL025,REP002,Sales pipeline coverage,Join coverage test,Validity,left join to required dimension and count missing matches,58429,247,0.9958,Needs analyst review
+SQL026,REP002,Sales pipeline coverage,Metric definition check,Definition,case logic compared with documented metric rule,95504,243,0.9975,Needs analyst review
+SQL031,REP003,Customer support SLA,Row count reconciliation,Reconciliation,count(*) by business_date,29791,224,0.9925,Needs analyst review
+SQL032,REP003,Customer support SLA,Duplicate key scan,Uniqueness,group by business_key having count(*) > 1,122806,163,0.9987,Needs analyst review
+SQL033,REP003,Customer support SLA,Null required fields,Completeness,sum(case when required_field is null then 1 end),21809,153,0.993,Needs analyst review
+SQL034,REP003,Customer support SLA,Date freshness check,Timeliness,max(updated_at) compared with refresh SLA,15913,59,0.9963,Ready for dashboard refresh
+SQL035,REP003,Customer support SLA,Join coverage test,Validity,left join to required dimension and count missing matches,94135,55,0.9994,Ready for dashboard refresh
+SQL036,REP003,Customer support SLA,Metric definition check,Definition,case logic compared with documented metric rule,47284,124,0.9974,Needs analyst review
+SQL041,REP004,Campaign performance recap,Row count reconciliation,Reconciliation,count(*) by business_date,139464,89,0.9994,Ready for dashboard refresh
+SQL042,REP004,Campaign performance recap,Duplicate key scan,Uniqueness,group by business_key having count(*) > 1,148879,81,0.9995,Ready for dashboard refresh
+SQL043,REP004,Campaign performance recap,Null required fields,Completeness,sum(case when required_field is null then 1 end),90966,218,0.9976,Needs analyst review
+SQL044,REP004,Campaign performance recap,Date freshness check,Timeliness,max(updated_at) compared with refresh SLA,125324,143,0.9989,Needs analyst review
+SQL045,REP004,Campaign performance recap,Join coverage test,Validity,left join to required dimension and count missing matches,169287,94,0.9994,Ready for dashboard refresh
+SQL046,REP004,Campaign performance recap,Metric definition check,Definition,case logic compared with documented metric rule,53060,221,0.9958,Needs analyst review
+SQL051,REP005,Product activation dashboard,Row count reconciliation,Reconciliation,count(*) by business_date,107899,14,0.9999,Ready for dashboard refresh
+SQL052,REP005,Product activation dashboard,Duplicate key scan,Uniqueness,group by business_key having count(*) > 1,165184,101,0.9994,Ready for dashboard refresh
+SQL053,REP005,Product activation dashboard,Null required fields,Completeness,sum(case when required_field is null then 1 end),122053,219,0.9982,Needs analyst review
+SQL054,REP005,Product activation dashboard,Date freshness check,Timeliness,max(updated_at) compared with refresh SLA,106130,15,0.9999,Ready for dashboard refresh
+SQL055,REP005,Product activation dashboard,Join coverage test,Validity,left join to required dimension and count missing matches,58145,142,0.9976,Needs analyst review
+SQL056,REP005,Product activation dashboard,Metric definition check,Definition,case logic compared with documented metric rule,20600,52,0.9975,Ready for dashboard refresh
+SQL061,REP006,Hiring capacity tracker,Row count reconciliation,Reconciliation,count(*) by business_date,144942,95,0.9993,Ready for dashboard refresh
+SQL062,REP006,Hiring capacity tracker,Duplicate key scan,Uniqueness,group by business_key having count(*) > 1,100090,166,0.9983,Needs analyst review
+SQL063,REP006,Hiring capacity tracker,Null required fields,Completeness,sum(case when required_field is null then 1 end),55861,234,0.9958,Needs analyst review
+SQL064,REP006,Hiring capacity tracker,Date freshness check,Timeliness,max(updated_at) compared with refresh SLA,34072,165,0.9952,Needs analyst review
+SQL065,REP006,Hiring capacity tracker,Join coverage test,Validity,left join to required dimension and count missing matches,142537,160,0.9989,Needs analyst review
+SQL066,REP006,Hiring capacity tracker,Metric definition check,Definition,case logic compared with documented metric rule,160692,198,0.9988,Needs analyst review
+SQL071,REP007,Executive KPI pack,Row count reconciliation,Reconciliation,count(*) by business_date,164450,200,0.9988,Needs analyst review
+SQL072,REP007,Executive KPI pack,Duplicate key scan,Uniqueness,group by business_key having count(*) > 1,158079,58,0.9996,Ready for dashboard refresh
+SQL073,REP007,Executive KPI pack,Null required fields,Completeness,sum(case when required_field is null then 1 end),95406,180,0.9981,Needs analyst review
+SQL074,REP007,Executive KPI pack,Date freshness check,Timeliness,max(updated_at) compared with refresh SLA,124225,107,0.9991,Ready for dashboard refresh
+SQL075,REP007,Executive KPI pack,Join coverage test,Validity,left join to required dimension and count missing matches,165283,43,0.9997,Ready for dashboard refresh
+SQL076,REP007,Executive KPI pack,Metric definition check,Definition,case logic compared with documented metric rule,39313,160,0.9959,Needs analyst review
+SQL081,REP008,Renewal risk workbook,Row count reconciliation,Reconciliation,count(*) by business_date,35096,122,0.9965,Needs analyst review
+SQL082,REP008,Renewal risk workbook,Duplicate key scan,Uniqueness,group by business_key having count(*) > 1,84253,59,0.9993,Ready for dashboard refresh
+SQL083,REP008,Renewal risk workbook,Null required fields,Completeness,sum(case when required_field is null then 1 end),52184,191,0.9963,Needs analyst review
+SQL084,REP008,Renewal risk workbook,Date freshness check,Timeliness,max(updated_at) compared with refresh SLA,41256,224,0.9946,Needs analyst review
+SQL085,REP008,Renewal risk workbook,Join coverage test,Validity,left join to required dimension and count missing matches,160549,70,0.9996,Ready for dashboard refresh
+SQL086,REP008,Renewal risk workbook,Metric definition check,Definition,case logic compared with documented metric rule,154881,196,0.9987,Needs analyst review

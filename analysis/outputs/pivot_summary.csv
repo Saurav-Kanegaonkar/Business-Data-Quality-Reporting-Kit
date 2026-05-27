@@ -1,0 +1,7 @@
+business_unit,source_system,kpi_name,current_period_value,prior_period_value,variance,variance_pct,failed_checks,critical_checks,reporting_confidence
+Sales operations,CRM,Account and opportunity reporting,553,508,45,0.089,23,5,68.4
+Finance operations,ERP,"Order, invoice, and revenue reporting",770,764,6,0.008,20,2,71.3
+Customer success,Support Desk,Ticket volume and SLA reporting,780,838,-58,-0.069,27,6,61.5
+Marketing operations,Marketing Automation,Campaign and lead funnel reporting,297,295,2,0.007,24,3,61.1
+Product operations,Product Analytics,Usage and activation reporting,621,584,37,0.063,32,8,57.7
+People operations,HRIS,Headcount and hiring reporting,311,294,17,0.058,22,0,68.8

@@ -1,0 +1,25 @@
+source_system,extract_id,owner,failed_checks,critical_checks,observed_exceptions,dimensions_impacted,qa_risk_score
+Product Analytics,EXT020,Product operations,10,3,820,Completeness; Definition; Timeliness; Uniqueness; Validity,97.3
+Product Analytics,EXT019,Product operations,9,3,747,Completeness; Definition; Timeliness; Uniqueness; Validity,93.7
+Support Desk,EXT011,Customer success,9,3,495,Completeness; Definition; Reconciliation; Timeliness; Uniqueness; Validity,91.2
+ERP,EXT008,Finance operations,7,2,560,Completeness; Reconciliation; Timeliness; Uniqueness,77.0
+Product Analytics,EXT018,Product operations,7,2,526,Completeness; Reconciliation; Timeliness; Validity,76.6
+Marketing Automation,EXT013,Marketing operations,10,1,513,Completeness; Definition; Reconciliation; Uniqueness; Validity,76.5
+Support Desk,EXT010,Customer success,8,1,615,Completeness; Reconciliation; Uniqueness; Validity,71.5
+CRM,EXT004,Sales operations,8,1,443,Completeness; Reconciliation; Timeliness; Validity,69.6
+Marketing Automation,EXT016,Marketing operations,7,1,704,Completeness; Definition; Reconciliation; Uniqueness; Validity,69.3
+Support Desk,EXT012,Customer success,7,1,450,Completeness; Definition; Reconciliation; Uniqueness; Validity,66.7
+CRM,EXT003,Sales operations,4,2,267,Completeness; Uniqueness; Validity,63.5
+ERP,EXT007,Finance operations,8,0,594,Completeness; Definition; Reconciliation; Timeliness; Validity,62.3
+CRM,EXT002,Sales operations,5,1,317,Completeness; Timeliness; Uniqueness,58.6
+CRM,EXT001,Sales operations,6,1,182,Completeness; Definition; Timeliness; Validity,58.3
+HRIS,EXT024,People operations,7,0,372,Completeness; Reconciliation; Timeliness; Uniqueness; Validity,56.5
+Product Analytics,EXT017,Product operations,6,0,408,Completeness; Reconciliation; Validity,54.1
+HRIS,EXT021,People operations,6,0,385,Completeness; Reconciliation; Timeliness,53.7
+Marketing Automation,EXT015,Marketing operations,4,1,227,Reconciliation; Timeliness; Uniqueness,53.6
+HRIS,EXT023,People operations,6,0,223,Definition; Timeliness; Uniqueness; Validity,50.5
+Support Desk,EXT009,Customer success,3,1,167,Timeliness; Uniqueness,48.7
+ERP,EXT006,Finance operations,4,0,353,Completeness; Timeliness; Validity,47.2
+Marketing Automation,EXT014,Marketing operations,3,0,262,Reconciliation; Timeliness; Validity,42.4
+HRIS,EXT022,People operations,3,0,216,Completeness; Timeliness; Uniqueness,41.3
+ERP,EXT005,Finance operations,1,0,62,Reconciliation,27.9

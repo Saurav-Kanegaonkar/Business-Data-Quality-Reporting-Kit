@@ -2,14 +2,14 @@
 
 ## What I analyzed
 
-I joined 5,040 daily metric rows, 760 source events, and 220 action candidates for data quality, junior analytics reporting, and dashboard documentation.
+I joined 24 source extracts, 864 validation checks, 48 stakeholder requests, and 8 recurring reports.
 
 ## Findings
 
-- The highest-priority source table is SOU004 with a priority score of 110.19.
-- The top queue combines 53.4 average risk with 79.6 quality score and $987,559 estimated impact.
-- The strongest use case is turning repeated stakeholder questions into a ranked operating digest.
+- `Executive KPI pack` needs analyst review first because its readiness score is 45.3.
+- `Hiring capacity tracker` is the strongest publish candidate with a readiness score of 90.7.
+- `EXT020` has the highest source QA risk, driven by 10 failed checks and 820 observed exceptions.
 
 ## Recommendation
 
-Prioritize the top queue before scaling more dashboards. The project should help leaders decide which source table risks need action, validation, or monitoring.
+Refresh reports only after the SQL QA evidence is archived, metric caveats are documented, and stakeholder owners have signed off on any unresolved source quality risk.

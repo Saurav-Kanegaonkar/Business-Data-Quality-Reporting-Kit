@@ -1,0 +1,4 @@
+section,message,owner_action
+Decision needed,Executive KPI pack has the lowest readiness score at 45.3 because of 102 failed checks.,"Run SQL exception query, assign source owner, document metric caveat"
+Ready to publish,Hiring capacity tracker is the cleanest candidate for refresh in Excel.,"Publish the refresh, attach SQL QA evidence, and log stakeholder signoff."
+Stakeholder queue,"31 requests remain open, including 3 blocked and 14 urgent items.","Use the request queue to sequence SQL validation, Excel pivots, and BI refresh work."

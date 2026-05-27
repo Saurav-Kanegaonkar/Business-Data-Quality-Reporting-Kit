@@ -1,0 +1,865 @@
+check_id,extract_id,source_system,dimension,check_name,week_number,expected_exceptions,observed_exceptions,status,severity,owner
+CHK0001,EXT001,CRM,Completeness,Completeness check for missing required fields,1,6,5,Pass,Low,Sales operations
+CHK0002,EXT001,CRM,Completeness,Completeness check for missing required fields,2,10,0,Pass,Low,Sales operations
+CHK0003,EXT001,CRM,Completeness,Completeness check for missing required fields,3,0,1,Pass,Low,Sales operations
+CHK0004,EXT001,CRM,Completeness,Completeness check for missing required fields,4,12,5,Pass,Low,Sales operations
+CHK0005,EXT001,CRM,Completeness,Completeness check for missing required fields,5,3,3,Pass,Low,Sales operations
+CHK0006,EXT001,CRM,Completeness,Completeness check for missing required fields,6,2,108,Fail,Medium,Sales operations
+CHK0007,EXT001,CRM,Validity,Validity check for values outside accepted business rules,1,0,3,Pass,Low,Sales operations
+CHK0008,EXT001,CRM,Validity,Validity check for values outside accepted business rules,2,0,1,Pass,Low,Sales operations
+CHK0009,EXT001,CRM,Validity,Validity check for values outside accepted business rules,3,0,8,Pass,Low,Sales operations
+CHK0010,EXT001,CRM,Validity,Validity check for values outside accepted business rules,4,0,3,Fail,High,Sales operations
+CHK0011,EXT001,CRM,Validity,Validity check for values outside accepted business rules,5,0,3,Pass,Low,Sales operations
+CHK0012,EXT001,CRM,Validity,Validity check for values outside accepted business rules,6,0,7,Pass,Low,Sales operations
+CHK0013,EXT001,CRM,Uniqueness,Uniqueness check for duplicate business keys,1,0,6,Pass,Low,Sales operations
+CHK0014,EXT001,CRM,Uniqueness,Uniqueness check for duplicate business keys,2,0,2,Pass,Low,Sales operations
+CHK0015,EXT001,CRM,Uniqueness,Uniqueness check for duplicate business keys,3,0,6,Pass,Low,Sales operations
+CHK0016,EXT001,CRM,Uniqueness,Uniqueness check for duplicate business keys,4,0,7,Pass,Low,Sales operations
+CHK0017,EXT001,CRM,Uniqueness,Uniqueness check for duplicate business keys,5,0,8,Pass,Low,Sales operations
+CHK0018,EXT001,CRM,Uniqueness,Uniqueness check for duplicate business keys,6,0,7,Pass,Low,Sales operations
+CHK0019,EXT001,CRM,Timeliness,Timeliness check for late refresh or stale extract,1,0,14,Fail,Medium,Sales operations
+CHK0020,EXT001,CRM,Timeliness,Timeliness check for late refresh or stale extract,2,0,8,Pass,Low,Sales operations
+CHK0021,EXT001,CRM,Timeliness,Timeliness check for late refresh or stale extract,3,0,12,Fail,Medium,Sales operations
+CHK0022,EXT001,CRM,Timeliness,Timeliness check for late refresh or stale extract,4,0,8,Pass,Low,Sales operations
+CHK0023,EXT001,CRM,Timeliness,Timeliness check for late refresh or stale extract,5,0,8,Pass,Low,Sales operations
+CHK0024,EXT001,CRM,Timeliness,Timeliness check for late refresh or stale extract,6,0,20,Fail,Critical,Sales operations
+CHK0025,EXT001,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,1,Pass,Low,Sales operations
+CHK0026,EXT001,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,3,Pass,Low,Sales operations
+CHK0027,EXT001,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,3,Pass,Low,Sales operations
+CHK0028,EXT001,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,0,Pass,Low,Sales operations
+CHK0029,EXT001,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,6,Pass,Low,Sales operations
+CHK0030,EXT001,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,8,Pass,Low,Sales operations
+CHK0031,EXT001,CRM,Definition,Definition check for metric or field definition is unclear,1,0,4,Pass,Low,Sales operations
+CHK0032,EXT001,CRM,Definition,Definition check for metric or field definition is unclear,2,0,5,Pass,Low,Sales operations
+CHK0033,EXT001,CRM,Definition,Definition check for metric or field definition is unclear,3,0,6,Pass,Low,Sales operations
+CHK0034,EXT001,CRM,Definition,Definition check for metric or field definition is unclear,4,0,4,Pass,Low,Sales operations
+CHK0035,EXT001,CRM,Definition,Definition check for metric or field definition is unclear,5,0,1,Pass,Low,Sales operations
+CHK0036,EXT001,CRM,Definition,Definition check for metric or field definition is unclear,6,0,25,Fail,High,Sales operations
+CHK0037,EXT002,CRM,Completeness,Completeness check for missing required fields,1,2,67,Fail,Medium,Sales operations
+CHK0038,EXT002,CRM,Completeness,Completeness check for missing required fields,2,3,1,Pass,Low,Sales operations
+CHK0039,EXT002,CRM,Completeness,Completeness check for missing required fields,3,7,2,Pass,Low,Sales operations
+CHK0040,EXT002,CRM,Completeness,Completeness check for missing required fields,4,9,4,Pass,Low,Sales operations
+CHK0041,EXT002,CRM,Completeness,Completeness check for missing required fields,5,0,8,Pass,Low,Sales operations
+CHK0042,EXT002,CRM,Completeness,Completeness check for missing required fields,6,4,8,Pass,Low,Sales operations
+CHK0043,EXT002,CRM,Validity,Validity check for values outside accepted business rules,1,0,1,Pass,Low,Sales operations
+CHK0044,EXT002,CRM,Validity,Validity check for values outside accepted business rules,2,0,2,Pass,Low,Sales operations
+CHK0045,EXT002,CRM,Validity,Validity check for values outside accepted business rules,3,0,1,Pass,Low,Sales operations
+CHK0046,EXT002,CRM,Validity,Validity check for values outside accepted business rules,4,0,2,Pass,Low,Sales operations
+CHK0047,EXT002,CRM,Validity,Validity check for values outside accepted business rules,5,0,3,Pass,Low,Sales operations
+CHK0048,EXT002,CRM,Validity,Validity check for values outside accepted business rules,6,0,3,Pass,Low,Sales operations
+CHK0049,EXT002,CRM,Uniqueness,Uniqueness check for duplicate business keys,1,0,4,Pass,Low,Sales operations
+CHK0050,EXT002,CRM,Uniqueness,Uniqueness check for duplicate business keys,2,0,4,Pass,Low,Sales operations
+CHK0051,EXT002,CRM,Uniqueness,Uniqueness check for duplicate business keys,3,0,0,Pass,Low,Sales operations
+CHK0052,EXT002,CRM,Uniqueness,Uniqueness check for duplicate business keys,4,0,70,Fail,Medium,Sales operations
+CHK0053,EXT002,CRM,Uniqueness,Uniqueness check for duplicate business keys,5,0,33,Fail,Medium,Sales operations
+CHK0054,EXT002,CRM,Uniqueness,Uniqueness check for duplicate business keys,6,0,4,Pass,Low,Sales operations
+CHK0055,EXT002,CRM,Timeliness,Timeliness check for late refresh or stale extract,1,0,109,Fail,Medium,Sales operations
+CHK0056,EXT002,CRM,Timeliness,Timeliness check for late refresh or stale extract,2,0,1,Pass,Low,Sales operations
+CHK0057,EXT002,CRM,Timeliness,Timeliness check for late refresh or stale extract,3,0,38,Fail,Critical,Sales operations
+CHK0058,EXT002,CRM,Timeliness,Timeliness check for late refresh or stale extract,4,0,5,Pass,Low,Sales operations
+CHK0059,EXT002,CRM,Timeliness,Timeliness check for late refresh or stale extract,5,0,2,Pass,Low,Sales operations
+CHK0060,EXT002,CRM,Timeliness,Timeliness check for late refresh or stale extract,6,0,0,Pass,Low,Sales operations
+CHK0061,EXT002,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,0,Pass,Low,Sales operations
+CHK0062,EXT002,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,3,Pass,Low,Sales operations
+CHK0063,EXT002,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,1,Pass,Low,Sales operations
+CHK0064,EXT002,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,8,Pass,Low,Sales operations
+CHK0065,EXT002,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,6,Pass,Low,Sales operations
+CHK0066,EXT002,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,2,Pass,Low,Sales operations
+CHK0067,EXT002,CRM,Definition,Definition check for metric or field definition is unclear,1,0,3,Pass,Low,Sales operations
+CHK0068,EXT002,CRM,Definition,Definition check for metric or field definition is unclear,2,0,2,Pass,Low,Sales operations
+CHK0069,EXT002,CRM,Definition,Definition check for metric or field definition is unclear,3,0,0,Pass,Low,Sales operations
+CHK0070,EXT002,CRM,Definition,Definition check for metric or field definition is unclear,4,0,5,Pass,Low,Sales operations
+CHK0071,EXT002,CRM,Definition,Definition check for metric or field definition is unclear,5,0,6,Pass,Low,Sales operations
+CHK0072,EXT002,CRM,Definition,Definition check for metric or field definition is unclear,6,0,3,Pass,Low,Sales operations
+CHK0073,EXT003,CRM,Completeness,Completeness check for missing required fields,1,6,1,Pass,Low,Sales operations
+CHK0074,EXT003,CRM,Completeness,Completeness check for missing required fields,2,3,7,Pass,Low,Sales operations
+CHK0075,EXT003,CRM,Completeness,Completeness check for missing required fields,3,5,7,Pass,Low,Sales operations
+CHK0076,EXT003,CRM,Completeness,Completeness check for missing required fields,4,3,3,Pass,Low,Sales operations
+CHK0077,EXT003,CRM,Completeness,Completeness check for missing required fields,5,4,84,Fail,Medium,Sales operations
+CHK0078,EXT003,CRM,Completeness,Completeness check for missing required fields,6,5,4,Pass,Low,Sales operations
+CHK0079,EXT003,CRM,Validity,Validity check for values outside accepted business rules,1,0,6,Pass,Low,Sales operations
+CHK0080,EXT003,CRM,Validity,Validity check for values outside accepted business rules,2,0,8,Pass,Low,Sales operations
+CHK0081,EXT003,CRM,Validity,Validity check for values outside accepted business rules,3,0,0,Pass,Low,Sales operations
+CHK0082,EXT003,CRM,Validity,Validity check for values outside accepted business rules,4,0,45,Fail,Critical,Sales operations
+CHK0083,EXT003,CRM,Validity,Validity check for values outside accepted business rules,5,0,4,Pass,Low,Sales operations
+CHK0084,EXT003,CRM,Validity,Validity check for values outside accepted business rules,6,0,88,Fail,High,Sales operations
+CHK0085,EXT003,CRM,Uniqueness,Uniqueness check for duplicate business keys,1,0,5,Pass,Low,Sales operations
+CHK0086,EXT003,CRM,Uniqueness,Uniqueness check for duplicate business keys,2,0,8,Pass,Low,Sales operations
+CHK0087,EXT003,CRM,Uniqueness,Uniqueness check for duplicate business keys,3,0,3,Pass,Low,Sales operations
+CHK0088,EXT003,CRM,Uniqueness,Uniqueness check for duplicate business keys,4,0,6,Pass,Low,Sales operations
+CHK0089,EXT003,CRM,Uniqueness,Uniqueness check for duplicate business keys,5,0,50,Fail,Critical,Sales operations
+CHK0090,EXT003,CRM,Uniqueness,Uniqueness check for duplicate business keys,6,0,1,Pass,Low,Sales operations
+CHK0091,EXT003,CRM,Timeliness,Timeliness check for late refresh or stale extract,1,0,5,Pass,Low,Sales operations
+CHK0092,EXT003,CRM,Timeliness,Timeliness check for late refresh or stale extract,2,0,1,Pass,Low,Sales operations
+CHK0093,EXT003,CRM,Timeliness,Timeliness check for late refresh or stale extract,3,0,4,Pass,Low,Sales operations
+CHK0094,EXT003,CRM,Timeliness,Timeliness check for late refresh or stale extract,4,0,6,Pass,Low,Sales operations
+CHK0095,EXT003,CRM,Timeliness,Timeliness check for late refresh or stale extract,5,0,4,Pass,Low,Sales operations
+CHK0096,EXT003,CRM,Timeliness,Timeliness check for late refresh or stale extract,6,0,3,Pass,Low,Sales operations
+CHK0097,EXT003,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,6,Pass,Low,Sales operations
+CHK0098,EXT003,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,2,Pass,Low,Sales operations
+CHK0099,EXT003,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,4,Pass,Low,Sales operations
+CHK0100,EXT003,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,0,Pass,Low,Sales operations
+CHK0101,EXT003,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,3,Pass,Low,Sales operations
+CHK0102,EXT003,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,5,Pass,Low,Sales operations
+CHK0103,EXT003,CRM,Definition,Definition check for metric or field definition is unclear,1,0,7,Pass,Low,Sales operations
+CHK0104,EXT003,CRM,Definition,Definition check for metric or field definition is unclear,2,0,8,Pass,Low,Sales operations
+CHK0105,EXT003,CRM,Definition,Definition check for metric or field definition is unclear,3,0,2,Pass,Low,Sales operations
+CHK0106,EXT003,CRM,Definition,Definition check for metric or field definition is unclear,4,0,4,Pass,Low,Sales operations
+CHK0107,EXT003,CRM,Definition,Definition check for metric or field definition is unclear,5,0,5,Pass,Low,Sales operations
+CHK0108,EXT003,CRM,Definition,Definition check for metric or field definition is unclear,6,0,3,Pass,Low,Sales operations
+CHK0109,EXT004,CRM,Completeness,Completeness check for missing required fields,1,12,3,Pass,Low,Sales operations
+CHK0110,EXT004,CRM,Completeness,Completeness check for missing required fields,2,7,62,Fail,Low,Sales operations
+CHK0111,EXT004,CRM,Completeness,Completeness check for missing required fields,3,7,1,Pass,Low,Sales operations
+CHK0112,EXT004,CRM,Completeness,Completeness check for missing required fields,4,11,3,Pass,Low,Sales operations
+CHK0113,EXT004,CRM,Completeness,Completeness check for missing required fields,5,6,7,Pass,Low,Sales operations
+CHK0114,EXT004,CRM,Completeness,Completeness check for missing required fields,6,12,1,Fail,High,Sales operations
+CHK0115,EXT004,CRM,Validity,Validity check for values outside accepted business rules,1,0,1,Pass,Low,Sales operations
+CHK0116,EXT004,CRM,Validity,Validity check for values outside accepted business rules,2,0,3,Pass,Low,Sales operations
+CHK0117,EXT004,CRM,Validity,Validity check for values outside accepted business rules,3,0,118,Fail,Critical,Sales operations
+CHK0118,EXT004,CRM,Validity,Validity check for values outside accepted business rules,4,0,31,Fail,Medium,Sales operations
+CHK0119,EXT004,CRM,Validity,Validity check for values outside accepted business rules,5,0,7,Pass,Low,Sales operations
+CHK0120,EXT004,CRM,Validity,Validity check for values outside accepted business rules,6,0,8,Pass,Low,Sales operations
+CHK0121,EXT004,CRM,Uniqueness,Uniqueness check for duplicate business keys,1,0,7,Pass,Low,Sales operations
+CHK0122,EXT004,CRM,Uniqueness,Uniqueness check for duplicate business keys,2,0,8,Pass,Low,Sales operations
+CHK0123,EXT004,CRM,Uniqueness,Uniqueness check for duplicate business keys,3,0,8,Pass,Low,Sales operations
+CHK0124,EXT004,CRM,Uniqueness,Uniqueness check for duplicate business keys,4,0,2,Pass,Low,Sales operations
+CHK0125,EXT004,CRM,Uniqueness,Uniqueness check for duplicate business keys,5,0,7,Pass,Low,Sales operations
+CHK0126,EXT004,CRM,Uniqueness,Uniqueness check for duplicate business keys,6,0,3,Pass,Low,Sales operations
+CHK0127,EXT004,CRM,Timeliness,Timeliness check for late refresh or stale extract,1,0,4,Pass,Low,Sales operations
+CHK0128,EXT004,CRM,Timeliness,Timeliness check for late refresh or stale extract,2,0,8,Pass,Low,Sales operations
+CHK0129,EXT004,CRM,Timeliness,Timeliness check for late refresh or stale extract,3,0,3,Pass,Low,Sales operations
+CHK0130,EXT004,CRM,Timeliness,Timeliness check for late refresh or stale extract,4,0,73,Fail,Low,Sales operations
+CHK0131,EXT004,CRM,Timeliness,Timeliness check for late refresh or stale extract,5,0,20,Fail,Medium,Sales operations
+CHK0132,EXT004,CRM,Timeliness,Timeliness check for late refresh or stale extract,6,0,39,Fail,Medium,Sales operations
+CHK0133,EXT004,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,1,Pass,Low,Sales operations
+CHK0134,EXT004,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,5,Pass,Low,Sales operations
+CHK0135,EXT004,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,6,Pass,Low,Sales operations
+CHK0136,EXT004,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,99,Fail,High,Sales operations
+CHK0137,EXT004,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,0,Pass,Low,Sales operations
+CHK0138,EXT004,CRM,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,6,Pass,Low,Sales operations
+CHK0139,EXT004,CRM,Definition,Definition check for metric or field definition is unclear,1,0,5,Pass,Low,Sales operations
+CHK0140,EXT004,CRM,Definition,Definition check for metric or field definition is unclear,2,0,6,Pass,Low,Sales operations
+CHK0141,EXT004,CRM,Definition,Definition check for metric or field definition is unclear,3,0,6,Pass,Low,Sales operations
+CHK0142,EXT004,CRM,Definition,Definition check for metric or field definition is unclear,4,0,8,Pass,Low,Sales operations
+CHK0143,EXT004,CRM,Definition,Definition check for metric or field definition is unclear,5,0,3,Pass,Low,Sales operations
+CHK0144,EXT004,CRM,Definition,Definition check for metric or field definition is unclear,6,0,4,Pass,Low,Sales operations
+CHK0145,EXT005,ERP,Completeness,Completeness check for missing required fields,1,6,0,Pass,Low,Finance operations
+CHK0146,EXT005,ERP,Completeness,Completeness check for missing required fields,2,11,6,Pass,Low,Finance operations
+CHK0147,EXT005,ERP,Completeness,Completeness check for missing required fields,3,2,7,Pass,Low,Finance operations
+CHK0148,EXT005,ERP,Completeness,Completeness check for missing required fields,4,0,8,Pass,Low,Finance operations
+CHK0149,EXT005,ERP,Completeness,Completeness check for missing required fields,5,1,0,Pass,Low,Finance operations
+CHK0150,EXT005,ERP,Completeness,Completeness check for missing required fields,6,7,2,Pass,Low,Finance operations
+CHK0151,EXT005,ERP,Validity,Validity check for values outside accepted business rules,1,0,4,Pass,Low,Finance operations
+CHK0152,EXT005,ERP,Validity,Validity check for values outside accepted business rules,2,0,3,Pass,Low,Finance operations
+CHK0153,EXT005,ERP,Validity,Validity check for values outside accepted business rules,3,0,5,Pass,Low,Finance operations
+CHK0154,EXT005,ERP,Validity,Validity check for values outside accepted business rules,4,0,6,Pass,Low,Finance operations
+CHK0155,EXT005,ERP,Validity,Validity check for values outside accepted business rules,5,0,6,Pass,Low,Finance operations
+CHK0156,EXT005,ERP,Validity,Validity check for values outside accepted business rules,6,0,1,Pass,Low,Finance operations
+CHK0157,EXT005,ERP,Uniqueness,Uniqueness check for duplicate business keys,1,0,8,Pass,Low,Finance operations
+CHK0158,EXT005,ERP,Uniqueness,Uniqueness check for duplicate business keys,2,0,5,Pass,Low,Finance operations
+CHK0159,EXT005,ERP,Uniqueness,Uniqueness check for duplicate business keys,3,0,1,Pass,Low,Finance operations
+CHK0160,EXT005,ERP,Uniqueness,Uniqueness check for duplicate business keys,4,0,0,Pass,Low,Finance operations
+CHK0161,EXT005,ERP,Uniqueness,Uniqueness check for duplicate business keys,5,0,3,Pass,Low,Finance operations
+CHK0162,EXT005,ERP,Uniqueness,Uniqueness check for duplicate business keys,6,0,0,Pass,Low,Finance operations
+CHK0163,EXT005,ERP,Timeliness,Timeliness check for late refresh or stale extract,1,0,3,Pass,Low,Finance operations
+CHK0164,EXT005,ERP,Timeliness,Timeliness check for late refresh or stale extract,2,0,1,Pass,Low,Finance operations
+CHK0165,EXT005,ERP,Timeliness,Timeliness check for late refresh or stale extract,3,0,3,Pass,Low,Finance operations
+CHK0166,EXT005,ERP,Timeliness,Timeliness check for late refresh or stale extract,4,0,4,Pass,Low,Finance operations
+CHK0167,EXT005,ERP,Timeliness,Timeliness check for late refresh or stale extract,5,0,2,Pass,Low,Finance operations
+CHK0168,EXT005,ERP,Timeliness,Timeliness check for late refresh or stale extract,6,0,1,Pass,Low,Finance operations
+CHK0169,EXT005,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,2,Pass,Low,Finance operations
+CHK0170,EXT005,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,1,Pass,Low,Finance operations
+CHK0171,EXT005,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,4,Pass,Low,Finance operations
+CHK0172,EXT005,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,6,Pass,Low,Finance operations
+CHK0173,EXT005,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,3,Pass,Low,Finance operations
+CHK0174,EXT005,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,62,Fail,High,Finance operations
+CHK0175,EXT005,ERP,Definition,Definition check for metric or field definition is unclear,1,0,4,Pass,Low,Finance operations
+CHK0176,EXT005,ERP,Definition,Definition check for metric or field definition is unclear,2,0,1,Pass,Low,Finance operations
+CHK0177,EXT005,ERP,Definition,Definition check for metric or field definition is unclear,3,0,0,Pass,Low,Finance operations
+CHK0178,EXT005,ERP,Definition,Definition check for metric or field definition is unclear,4,0,6,Pass,Low,Finance operations
+CHK0179,EXT005,ERP,Definition,Definition check for metric or field definition is unclear,5,0,1,Pass,Low,Finance operations
+CHK0180,EXT005,ERP,Definition,Definition check for metric or field definition is unclear,6,0,5,Pass,Low,Finance operations
+CHK0181,EXT006,ERP,Completeness,Completeness check for missing required fields,1,1,125,Fail,Medium,Finance operations
+CHK0182,EXT006,ERP,Completeness,Completeness check for missing required fields,2,10,5,Pass,Low,Finance operations
+CHK0183,EXT006,ERP,Completeness,Completeness check for missing required fields,3,11,7,Pass,Low,Finance operations
+CHK0184,EXT006,ERP,Completeness,Completeness check for missing required fields,4,9,69,Fail,Low,Finance operations
+CHK0185,EXT006,ERP,Completeness,Completeness check for missing required fields,5,12,8,Pass,Low,Finance operations
+CHK0186,EXT006,ERP,Completeness,Completeness check for missing required fields,6,11,6,Pass,Low,Finance operations
+CHK0187,EXT006,ERP,Validity,Validity check for values outside accepted business rules,1,0,5,Pass,Low,Finance operations
+CHK0188,EXT006,ERP,Validity,Validity check for values outside accepted business rules,2,0,1,Pass,Low,Finance operations
+CHK0189,EXT006,ERP,Validity,Validity check for values outside accepted business rules,3,0,7,Pass,Low,Finance operations
+CHK0190,EXT006,ERP,Validity,Validity check for values outside accepted business rules,4,0,97,Fail,Medium,Finance operations
+CHK0191,EXT006,ERP,Validity,Validity check for values outside accepted business rules,5,0,7,Pass,Low,Finance operations
+CHK0192,EXT006,ERP,Validity,Validity check for values outside accepted business rules,6,0,2,Pass,Low,Finance operations
+CHK0193,EXT006,ERP,Uniqueness,Uniqueness check for duplicate business keys,1,0,5,Pass,Low,Finance operations
+CHK0194,EXT006,ERP,Uniqueness,Uniqueness check for duplicate business keys,2,0,5,Pass,Low,Finance operations
+CHK0195,EXT006,ERP,Uniqueness,Uniqueness check for duplicate business keys,3,0,4,Pass,Low,Finance operations
+CHK0196,EXT006,ERP,Uniqueness,Uniqueness check for duplicate business keys,4,0,8,Pass,Low,Finance operations
+CHK0197,EXT006,ERP,Uniqueness,Uniqueness check for duplicate business keys,5,0,1,Pass,Low,Finance operations
+CHK0198,EXT006,ERP,Uniqueness,Uniqueness check for duplicate business keys,6,0,6,Pass,Low,Finance operations
+CHK0199,EXT006,ERP,Timeliness,Timeliness check for late refresh or stale extract,1,0,3,Pass,Low,Finance operations
+CHK0200,EXT006,ERP,Timeliness,Timeliness check for late refresh or stale extract,2,0,7,Pass,Low,Finance operations
+CHK0201,EXT006,ERP,Timeliness,Timeliness check for late refresh or stale extract,3,0,0,Pass,Low,Finance operations
+CHK0202,EXT006,ERP,Timeliness,Timeliness check for late refresh or stale extract,4,0,62,Fail,Medium,Finance operations
+CHK0203,EXT006,ERP,Timeliness,Timeliness check for late refresh or stale extract,5,0,5,Pass,Low,Finance operations
+CHK0204,EXT006,ERP,Timeliness,Timeliness check for late refresh or stale extract,6,0,8,Pass,Low,Finance operations
+CHK0205,EXT006,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,8,Pass,Low,Finance operations
+CHK0206,EXT006,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,7,Pass,Low,Finance operations
+CHK0207,EXT006,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,4,Pass,Low,Finance operations
+CHK0208,EXT006,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,3,Pass,Low,Finance operations
+CHK0209,EXT006,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,8,Pass,Low,Finance operations
+CHK0210,EXT006,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,2,Pass,Low,Finance operations
+CHK0211,EXT006,ERP,Definition,Definition check for metric or field definition is unclear,1,0,7,Pass,Low,Finance operations
+CHK0212,EXT006,ERP,Definition,Definition check for metric or field definition is unclear,2,0,8,Pass,Low,Finance operations
+CHK0213,EXT006,ERP,Definition,Definition check for metric or field definition is unclear,3,0,1,Pass,Low,Finance operations
+CHK0214,EXT006,ERP,Definition,Definition check for metric or field definition is unclear,4,0,4,Pass,Low,Finance operations
+CHK0215,EXT006,ERP,Definition,Definition check for metric or field definition is unclear,5,0,2,Pass,Low,Finance operations
+CHK0216,EXT006,ERP,Definition,Definition check for metric or field definition is unclear,6,0,8,Pass,Low,Finance operations
+CHK0217,EXT007,ERP,Completeness,Completeness check for missing required fields,1,8,13,Fail,Low,Finance operations
+CHK0218,EXT007,ERP,Completeness,Completeness check for missing required fields,2,10,2,Pass,Low,Finance operations
+CHK0219,EXT007,ERP,Completeness,Completeness check for missing required fields,3,1,7,Pass,Low,Finance operations
+CHK0220,EXT007,ERP,Completeness,Completeness check for missing required fields,4,7,4,Pass,Low,Finance operations
+CHK0221,EXT007,ERP,Completeness,Completeness check for missing required fields,5,2,5,Pass,Low,Finance operations
+CHK0222,EXT007,ERP,Completeness,Completeness check for missing required fields,6,7,4,Pass,Low,Finance operations
+CHK0223,EXT007,ERP,Validity,Validity check for values outside accepted business rules,1,0,125,Fail,Low,Finance operations
+CHK0224,EXT007,ERP,Validity,Validity check for values outside accepted business rules,2,0,13,Fail,High,Finance operations
+CHK0225,EXT007,ERP,Validity,Validity check for values outside accepted business rules,3,0,77,Fail,High,Finance operations
+CHK0226,EXT007,ERP,Validity,Validity check for values outside accepted business rules,4,0,106,Fail,Medium,Finance operations
+CHK0227,EXT007,ERP,Validity,Validity check for values outside accepted business rules,5,0,3,Pass,Low,Finance operations
+CHK0228,EXT007,ERP,Validity,Validity check for values outside accepted business rules,6,0,6,Pass,Low,Finance operations
+CHK0229,EXT007,ERP,Uniqueness,Uniqueness check for duplicate business keys,1,0,7,Pass,Low,Finance operations
+CHK0230,EXT007,ERP,Uniqueness,Uniqueness check for duplicate business keys,2,0,6,Pass,Low,Finance operations
+CHK0231,EXT007,ERP,Uniqueness,Uniqueness check for duplicate business keys,3,0,0,Pass,Low,Finance operations
+CHK0232,EXT007,ERP,Uniqueness,Uniqueness check for duplicate business keys,4,0,1,Pass,Low,Finance operations
+CHK0233,EXT007,ERP,Uniqueness,Uniqueness check for duplicate business keys,5,0,3,Pass,Low,Finance operations
+CHK0234,EXT007,ERP,Uniqueness,Uniqueness check for duplicate business keys,6,0,4,Pass,Low,Finance operations
+CHK0235,EXT007,ERP,Timeliness,Timeliness check for late refresh or stale extract,1,0,2,Pass,Low,Finance operations
+CHK0236,EXT007,ERP,Timeliness,Timeliness check for late refresh or stale extract,2,0,8,Pass,Low,Finance operations
+CHK0237,EXT007,ERP,Timeliness,Timeliness check for late refresh or stale extract,3,0,115,Fail,Low,Finance operations
+CHK0238,EXT007,ERP,Timeliness,Timeliness check for late refresh or stale extract,4,0,7,Pass,Low,Finance operations
+CHK0239,EXT007,ERP,Timeliness,Timeliness check for late refresh or stale extract,5,0,3,Pass,Low,Finance operations
+CHK0240,EXT007,ERP,Timeliness,Timeliness check for late refresh or stale extract,6,0,4,Pass,Low,Finance operations
+CHK0241,EXT007,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,7,Pass,Low,Finance operations
+CHK0242,EXT007,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,67,Fail,Medium,Finance operations
+CHK0243,EXT007,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,3,Pass,Low,Finance operations
+CHK0244,EXT007,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,8,Pass,Low,Finance operations
+CHK0245,EXT007,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,2,Pass,Low,Finance operations
+CHK0246,EXT007,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,2,Pass,Low,Finance operations
+CHK0247,EXT007,ERP,Definition,Definition check for metric or field definition is unclear,1,0,78,Fail,Low,Finance operations
+CHK0248,EXT007,ERP,Definition,Definition check for metric or field definition is unclear,2,0,4,Pass,Low,Finance operations
+CHK0249,EXT007,ERP,Definition,Definition check for metric or field definition is unclear,3,0,7,Pass,Low,Finance operations
+CHK0250,EXT007,ERP,Definition,Definition check for metric or field definition is unclear,4,0,6,Pass,Low,Finance operations
+CHK0251,EXT007,ERP,Definition,Definition check for metric or field definition is unclear,5,0,8,Pass,Low,Finance operations
+CHK0252,EXT007,ERP,Definition,Definition check for metric or field definition is unclear,6,0,7,Pass,Low,Finance operations
+CHK0253,EXT008,ERP,Completeness,Completeness check for missing required fields,1,11,110,Fail,Low,Finance operations
+CHK0254,EXT008,ERP,Completeness,Completeness check for missing required fields,2,0,4,Pass,Low,Finance operations
+CHK0255,EXT008,ERP,Completeness,Completeness check for missing required fields,3,12,5,Fail,Critical,Finance operations
+CHK0256,EXT008,ERP,Completeness,Completeness check for missing required fields,4,9,4,Pass,Low,Finance operations
+CHK0257,EXT008,ERP,Completeness,Completeness check for missing required fields,5,8,120,Fail,High,Finance operations
+CHK0258,EXT008,ERP,Completeness,Completeness check for missing required fields,6,2,4,Pass,Low,Finance operations
+CHK0259,EXT008,ERP,Validity,Validity check for values outside accepted business rules,1,0,6,Pass,Low,Finance operations
+CHK0260,EXT008,ERP,Validity,Validity check for values outside accepted business rules,2,0,7,Pass,Low,Finance operations
+CHK0261,EXT008,ERP,Validity,Validity check for values outside accepted business rules,3,0,7,Pass,Low,Finance operations
+CHK0262,EXT008,ERP,Validity,Validity check for values outside accepted business rules,4,0,5,Pass,Low,Finance operations
+CHK0263,EXT008,ERP,Validity,Validity check for values outside accepted business rules,5,0,1,Pass,Low,Finance operations
+CHK0264,EXT008,ERP,Validity,Validity check for values outside accepted business rules,6,0,5,Pass,Low,Finance operations
+CHK0265,EXT008,ERP,Uniqueness,Uniqueness check for duplicate business keys,1,0,7,Pass,Low,Finance operations
+CHK0266,EXT008,ERP,Uniqueness,Uniqueness check for duplicate business keys,2,0,6,Pass,Low,Finance operations
+CHK0267,EXT008,ERP,Uniqueness,Uniqueness check for duplicate business keys,3,0,8,Pass,Low,Finance operations
+CHK0268,EXT008,ERP,Uniqueness,Uniqueness check for duplicate business keys,4,0,64,Fail,Low,Finance operations
+CHK0269,EXT008,ERP,Uniqueness,Uniqueness check for duplicate business keys,5,0,6,Pass,Low,Finance operations
+CHK0270,EXT008,ERP,Uniqueness,Uniqueness check for duplicate business keys,6,0,0,Pass,Low,Finance operations
+CHK0271,EXT008,ERP,Timeliness,Timeliness check for late refresh or stale extract,1,0,8,Pass,Low,Finance operations
+CHK0272,EXT008,ERP,Timeliness,Timeliness check for late refresh or stale extract,2,0,0,Pass,Low,Finance operations
+CHK0273,EXT008,ERP,Timeliness,Timeliness check for late refresh or stale extract,3,0,127,Fail,Medium,Finance operations
+CHK0274,EXT008,ERP,Timeliness,Timeliness check for late refresh or stale extract,4,0,0,Pass,Low,Finance operations
+CHK0275,EXT008,ERP,Timeliness,Timeliness check for late refresh or stale extract,5,0,73,Fail,Medium,Finance operations
+CHK0276,EXT008,ERP,Timeliness,Timeliness check for late refresh or stale extract,6,0,7,Pass,Low,Finance operations
+CHK0277,EXT008,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,61,Fail,Critical,Finance operations
+CHK0278,EXT008,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,4,Pass,Low,Finance operations
+CHK0279,EXT008,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,8,Pass,Low,Finance operations
+CHK0280,EXT008,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,3,Pass,Low,Finance operations
+CHK0281,EXT008,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,1,Pass,Low,Finance operations
+CHK0282,EXT008,ERP,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,1,Pass,Low,Finance operations
+CHK0283,EXT008,ERP,Definition,Definition check for metric or field definition is unclear,1,0,2,Pass,Low,Finance operations
+CHK0284,EXT008,ERP,Definition,Definition check for metric or field definition is unclear,2,0,4,Pass,Low,Finance operations
+CHK0285,EXT008,ERP,Definition,Definition check for metric or field definition is unclear,3,0,4,Pass,Low,Finance operations
+CHK0286,EXT008,ERP,Definition,Definition check for metric or field definition is unclear,4,0,7,Pass,Low,Finance operations
+CHK0287,EXT008,ERP,Definition,Definition check for metric or field definition is unclear,5,0,3,Pass,Low,Finance operations
+CHK0288,EXT008,ERP,Definition,Definition check for metric or field definition is unclear,6,0,2,Pass,Low,Finance operations
+CHK0289,EXT009,Support Desk,Completeness,Completeness check for missing required fields,1,11,8,Pass,Low,Customer success
+CHK0290,EXT009,Support Desk,Completeness,Completeness check for missing required fields,2,4,1,Pass,Low,Customer success
+CHK0291,EXT009,Support Desk,Completeness,Completeness check for missing required fields,3,5,6,Pass,Low,Customer success
+CHK0292,EXT009,Support Desk,Completeness,Completeness check for missing required fields,4,4,8,Pass,Low,Customer success
+CHK0293,EXT009,Support Desk,Completeness,Completeness check for missing required fields,5,11,4,Pass,Low,Customer success
+CHK0294,EXT009,Support Desk,Completeness,Completeness check for missing required fields,6,2,7,Pass,Low,Customer success
+CHK0295,EXT009,Support Desk,Validity,Validity check for values outside accepted business rules,1,0,7,Pass,Low,Customer success
+CHK0296,EXT009,Support Desk,Validity,Validity check for values outside accepted business rules,2,0,8,Pass,Low,Customer success
+CHK0297,EXT009,Support Desk,Validity,Validity check for values outside accepted business rules,3,0,6,Pass,Low,Customer success
+CHK0298,EXT009,Support Desk,Validity,Validity check for values outside accepted business rules,4,0,5,Pass,Low,Customer success
+CHK0299,EXT009,Support Desk,Validity,Validity check for values outside accepted business rules,5,0,3,Pass,Low,Customer success
+CHK0300,EXT009,Support Desk,Validity,Validity check for values outside accepted business rules,6,0,3,Pass,Low,Customer success
+CHK0301,EXT009,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,1,0,6,Pass,Low,Customer success
+CHK0302,EXT009,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,2,0,97,Fail,High,Customer success
+CHK0303,EXT009,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,3,0,2,Pass,Low,Customer success
+CHK0304,EXT009,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,4,0,0,Pass,Low,Customer success
+CHK0305,EXT009,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,5,0,5,Pass,Low,Customer success
+CHK0306,EXT009,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,6,0,7,Pass,Low,Customer success
+CHK0307,EXT009,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,1,0,3,Fail,Critical,Customer success
+CHK0308,EXT009,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,2,0,6,Pass,Low,Customer success
+CHK0309,EXT009,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,3,0,2,Pass,Low,Customer success
+CHK0310,EXT009,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,4,0,67,Fail,High,Customer success
+CHK0311,EXT009,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,5,0,6,Pass,Low,Customer success
+CHK0312,EXT009,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,6,0,5,Pass,Low,Customer success
+CHK0313,EXT009,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,8,Pass,Low,Customer success
+CHK0314,EXT009,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,5,Pass,Low,Customer success
+CHK0315,EXT009,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,7,Pass,Low,Customer success
+CHK0316,EXT009,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,0,Pass,Low,Customer success
+CHK0317,EXT009,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,3,Pass,Low,Customer success
+CHK0318,EXT009,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,4,Pass,Low,Customer success
+CHK0319,EXT009,Support Desk,Definition,Definition check for metric or field definition is unclear,1,0,1,Pass,Low,Customer success
+CHK0320,EXT009,Support Desk,Definition,Definition check for metric or field definition is unclear,2,0,1,Pass,Low,Customer success
+CHK0321,EXT009,Support Desk,Definition,Definition check for metric or field definition is unclear,3,0,1,Pass,Low,Customer success
+CHK0322,EXT009,Support Desk,Definition,Definition check for metric or field definition is unclear,4,0,4,Pass,Low,Customer success
+CHK0323,EXT009,Support Desk,Definition,Definition check for metric or field definition is unclear,5,0,0,Pass,Low,Customer success
+CHK0324,EXT009,Support Desk,Definition,Definition check for metric or field definition is unclear,6,0,0,Pass,Low,Customer success
+CHK0325,EXT010,Support Desk,Completeness,Completeness check for missing required fields,1,6,5,Pass,Low,Customer success
+CHK0326,EXT010,Support Desk,Completeness,Completeness check for missing required fields,2,2,46,Fail,Medium,Customer success
+CHK0327,EXT010,Support Desk,Completeness,Completeness check for missing required fields,3,9,97,Fail,High,Customer success
+CHK0328,EXT010,Support Desk,Completeness,Completeness check for missing required fields,4,9,7,Pass,Low,Customer success
+CHK0329,EXT010,Support Desk,Completeness,Completeness check for missing required fields,5,7,65,Fail,Medium,Customer success
+CHK0330,EXT010,Support Desk,Completeness,Completeness check for missing required fields,6,12,0,Pass,Low,Customer success
+CHK0331,EXT010,Support Desk,Validity,Validity check for values outside accepted business rules,1,0,4,Pass,Low,Customer success
+CHK0332,EXT010,Support Desk,Validity,Validity check for values outside accepted business rules,2,0,2,Pass,Low,Customer success
+CHK0333,EXT010,Support Desk,Validity,Validity check for values outside accepted business rules,3,0,76,Fail,Critical,Customer success
+CHK0334,EXT010,Support Desk,Validity,Validity check for values outside accepted business rules,4,0,6,Pass,Low,Customer success
+CHK0335,EXT010,Support Desk,Validity,Validity check for values outside accepted business rules,5,0,7,Pass,Low,Customer success
+CHK0336,EXT010,Support Desk,Validity,Validity check for values outside accepted business rules,6,0,3,Pass,Low,Customer success
+CHK0337,EXT010,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,1,0,7,Pass,Low,Customer success
+CHK0338,EXT010,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,2,0,91,Fail,Medium,Customer success
+CHK0339,EXT010,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,3,0,4,Pass,Low,Customer success
+CHK0340,EXT010,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,4,0,101,Fail,High,Customer success
+CHK0341,EXT010,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,5,0,0,Pass,Low,Customer success
+CHK0342,EXT010,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,6,0,7,Pass,Low,Customer success
+CHK0343,EXT010,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,1,0,4,Pass,Low,Customer success
+CHK0344,EXT010,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,2,0,3,Pass,Low,Customer success
+CHK0345,EXT010,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,3,0,5,Pass,Low,Customer success
+CHK0346,EXT010,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,4,0,3,Pass,Low,Customer success
+CHK0347,EXT010,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,5,0,2,Pass,Low,Customer success
+CHK0348,EXT010,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,6,0,0,Pass,Low,Customer success
+CHK0349,EXT010,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,7,Pass,Low,Customer success
+CHK0350,EXT010,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,33,Fail,Medium,Customer success
+CHK0351,EXT010,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,106,Fail,Medium,Customer success
+CHK0352,EXT010,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,2,Pass,Low,Customer success
+CHK0353,EXT010,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,5,Pass,Low,Customer success
+CHK0354,EXT010,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,4,Pass,Low,Customer success
+CHK0355,EXT010,Support Desk,Definition,Definition check for metric or field definition is unclear,1,0,4,Pass,Low,Customer success
+CHK0356,EXT010,Support Desk,Definition,Definition check for metric or field definition is unclear,2,0,7,Pass,Low,Customer success
+CHK0357,EXT010,Support Desk,Definition,Definition check for metric or field definition is unclear,3,0,4,Pass,Low,Customer success
+CHK0358,EXT010,Support Desk,Definition,Definition check for metric or field definition is unclear,4,0,5,Pass,Low,Customer success
+CHK0359,EXT010,Support Desk,Definition,Definition check for metric or field definition is unclear,5,0,7,Pass,Low,Customer success
+CHK0360,EXT010,Support Desk,Definition,Definition check for metric or field definition is unclear,6,0,2,Pass,Low,Customer success
+CHK0361,EXT011,Support Desk,Completeness,Completeness check for missing required fields,1,10,3,Pass,Low,Customer success
+CHK0362,EXT011,Support Desk,Completeness,Completeness check for missing required fields,2,12,6,Pass,Low,Customer success
+CHK0363,EXT011,Support Desk,Completeness,Completeness check for missing required fields,3,12,1,Pass,Low,Customer success
+CHK0364,EXT011,Support Desk,Completeness,Completeness check for missing required fields,4,8,4,Pass,Low,Customer success
+CHK0365,EXT011,Support Desk,Completeness,Completeness check for missing required fields,5,9,67,Fail,Medium,Customer success
+CHK0366,EXT011,Support Desk,Completeness,Completeness check for missing required fields,6,1,5,Pass,Low,Customer success
+CHK0367,EXT011,Support Desk,Validity,Validity check for values outside accepted business rules,1,0,7,Pass,Low,Customer success
+CHK0368,EXT011,Support Desk,Validity,Validity check for values outside accepted business rules,2,0,83,Fail,Critical,Customer success
+CHK0369,EXT011,Support Desk,Validity,Validity check for values outside accepted business rules,3,0,3,Pass,Low,Customer success
+CHK0370,EXT011,Support Desk,Validity,Validity check for values outside accepted business rules,4,0,7,Pass,Low,Customer success
+CHK0371,EXT011,Support Desk,Validity,Validity check for values outside accepted business rules,5,0,4,Pass,Low,Customer success
+CHK0372,EXT011,Support Desk,Validity,Validity check for values outside accepted business rules,6,0,1,Pass,Low,Customer success
+CHK0373,EXT011,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,1,0,77,Fail,Critical,Customer success
+CHK0374,EXT011,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,2,0,1,Pass,Low,Customer success
+CHK0375,EXT011,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,3,0,34,Fail,Critical,Customer success
+CHK0376,EXT011,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,4,0,5,Pass,Low,Customer success
+CHK0377,EXT011,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,5,0,8,Pass,Low,Customer success
+CHK0378,EXT011,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,6,0,2,Pass,Low,Customer success
+CHK0379,EXT011,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,1,0,1,Pass,Low,Customer success
+CHK0380,EXT011,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,2,0,6,Pass,Low,Customer success
+CHK0381,EXT011,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,3,0,4,Pass,Low,Customer success
+CHK0382,EXT011,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,4,0,113,Fail,Medium,Customer success
+CHK0383,EXT011,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,5,0,3,Pass,Low,Customer success
+CHK0384,EXT011,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,6,0,1,Pass,Low,Customer success
+CHK0385,EXT011,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,5,Pass,Low,Customer success
+CHK0386,EXT011,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,5,Pass,Low,Customer success
+CHK0387,EXT011,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,31,Fail,Medium,Customer success
+CHK0388,EXT011,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,7,Pass,Low,Customer success
+CHK0389,EXT011,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,5,Fail,Medium,Customer success
+CHK0390,EXT011,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,32,Fail,Medium,Customer success
+CHK0391,EXT011,Support Desk,Definition,Definition check for metric or field definition is unclear,1,0,3,Pass,Low,Customer success
+CHK0392,EXT011,Support Desk,Definition,Definition check for metric or field definition is unclear,2,0,53,Fail,High,Customer success
+CHK0393,EXT011,Support Desk,Definition,Definition check for metric or field definition is unclear,3,0,3,Pass,Low,Customer success
+CHK0394,EXT011,Support Desk,Definition,Definition check for metric or field definition is unclear,4,0,2,Pass,Low,Customer success
+CHK0395,EXT011,Support Desk,Definition,Definition check for metric or field definition is unclear,5,0,0,Pass,Low,Customer success
+CHK0396,EXT011,Support Desk,Definition,Definition check for metric or field definition is unclear,6,0,2,Pass,Low,Customer success
+CHK0397,EXT012,Support Desk,Completeness,Completeness check for missing required fields,1,4,8,Pass,Low,Customer success
+CHK0398,EXT012,Support Desk,Completeness,Completeness check for missing required fields,2,10,1,Pass,Low,Customer success
+CHK0399,EXT012,Support Desk,Completeness,Completeness check for missing required fields,3,0,2,Pass,Low,Customer success
+CHK0400,EXT012,Support Desk,Completeness,Completeness check for missing required fields,4,9,3,Pass,Low,Customer success
+CHK0401,EXT012,Support Desk,Completeness,Completeness check for missing required fields,5,4,2,Pass,Low,Customer success
+CHK0402,EXT012,Support Desk,Completeness,Completeness check for missing required fields,6,11,29,Fail,High,Customer success
+CHK0403,EXT012,Support Desk,Validity,Validity check for values outside accepted business rules,1,0,92,Fail,Medium,Customer success
+CHK0404,EXT012,Support Desk,Validity,Validity check for values outside accepted business rules,2,0,1,Pass,Low,Customer success
+CHK0405,EXT012,Support Desk,Validity,Validity check for values outside accepted business rules,3,0,3,Pass,Low,Customer success
+CHK0406,EXT012,Support Desk,Validity,Validity check for values outside accepted business rules,4,0,0,Pass,Low,Customer success
+CHK0407,EXT012,Support Desk,Validity,Validity check for values outside accepted business rules,5,0,8,Pass,Low,Customer success
+CHK0408,EXT012,Support Desk,Validity,Validity check for values outside accepted business rules,6,0,0,Pass,Low,Customer success
+CHK0409,EXT012,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,1,0,102,Fail,Medium,Customer success
+CHK0410,EXT012,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,2,0,1,Pass,Low,Customer success
+CHK0411,EXT012,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,3,0,7,Pass,Low,Customer success
+CHK0412,EXT012,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,4,0,37,Fail,Low,Customer success
+CHK0413,EXT012,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,5,0,83,Fail,Medium,Customer success
+CHK0414,EXT012,Support Desk,Uniqueness,Uniqueness check for duplicate business keys,6,0,8,Pass,Low,Customer success
+CHK0415,EXT012,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,1,0,8,Pass,Low,Customer success
+CHK0416,EXT012,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,2,0,1,Pass,Low,Customer success
+CHK0417,EXT012,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,3,0,1,Pass,Low,Customer success
+CHK0418,EXT012,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,4,0,8,Pass,Low,Customer success
+CHK0419,EXT012,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,5,0,3,Pass,Low,Customer success
+CHK0420,EXT012,Support Desk,Timeliness,Timeliness check for late refresh or stale extract,6,0,3,Pass,Low,Customer success
+CHK0421,EXT012,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,7,Pass,Low,Customer success
+CHK0422,EXT012,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,1,Pass,Low,Customer success
+CHK0423,EXT012,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,5,Pass,Low,Customer success
+CHK0424,EXT012,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,5,Pass,Low,Customer success
+CHK0425,EXT012,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,7,Pass,Low,Customer success
+CHK0426,EXT012,Support Desk,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,23,Fail,High,Customer success
+CHK0427,EXT012,Support Desk,Definition,Definition check for metric or field definition is unclear,1,0,5,Pass,Low,Customer success
+CHK0428,EXT012,Support Desk,Definition,Definition check for metric or field definition is unclear,2,0,8,Pass,Low,Customer success
+CHK0429,EXT012,Support Desk,Definition,Definition check for metric or field definition is unclear,3,0,84,Fail,Critical,Customer success
+CHK0430,EXT012,Support Desk,Definition,Definition check for metric or field definition is unclear,4,0,6,Pass,Low,Customer success
+CHK0431,EXT012,Support Desk,Definition,Definition check for metric or field definition is unclear,5,0,6,Pass,Low,Customer success
+CHK0432,EXT012,Support Desk,Definition,Definition check for metric or field definition is unclear,6,0,0,Pass,Low,Customer success
+CHK0433,EXT013,Marketing Automation,Completeness,Completeness check for missing required fields,1,5,4,Pass,Low,Marketing operations
+CHK0434,EXT013,Marketing Automation,Completeness,Completeness check for missing required fields,2,10,39,Fail,Medium,Marketing operations
+CHK0435,EXT013,Marketing Automation,Completeness,Completeness check for missing required fields,3,5,1,Pass,Low,Marketing operations
+CHK0436,EXT013,Marketing Automation,Completeness,Completeness check for missing required fields,4,1,5,Pass,Low,Marketing operations
+CHK0437,EXT013,Marketing Automation,Completeness,Completeness check for missing required fields,5,12,3,Pass,Low,Marketing operations
+CHK0438,EXT013,Marketing Automation,Completeness,Completeness check for missing required fields,6,12,8,Pass,Low,Marketing operations
+CHK0439,EXT013,Marketing Automation,Validity,Validity check for values outside accepted business rules,1,0,8,Pass,Low,Marketing operations
+CHK0440,EXT013,Marketing Automation,Validity,Validity check for values outside accepted business rules,2,0,68,Fail,Critical,Marketing operations
+CHK0441,EXT013,Marketing Automation,Validity,Validity check for values outside accepted business rules,3,0,79,Fail,Medium,Marketing operations
+CHK0442,EXT013,Marketing Automation,Validity,Validity check for values outside accepted business rules,4,0,5,Pass,Low,Marketing operations
+CHK0443,EXT013,Marketing Automation,Validity,Validity check for values outside accepted business rules,5,0,102,Fail,High,Marketing operations
+CHK0444,EXT013,Marketing Automation,Validity,Validity check for values outside accepted business rules,6,0,7,Fail,High,Marketing operations
+CHK0445,EXT013,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,1,0,96,Fail,Medium,Marketing operations
+CHK0446,EXT013,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,2,0,5,Pass,Low,Marketing operations
+CHK0447,EXT013,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,3,0,4,Pass,Low,Marketing operations
+CHK0448,EXT013,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,4,0,1,Pass,Low,Marketing operations
+CHK0449,EXT013,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,5,0,2,Pass,Low,Marketing operations
+CHK0450,EXT013,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,6,0,0,Pass,Low,Marketing operations
+CHK0451,EXT013,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,1,0,4,Pass,Low,Marketing operations
+CHK0452,EXT013,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,2,0,6,Pass,Low,Marketing operations
+CHK0453,EXT013,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,3,0,7,Pass,Low,Marketing operations
+CHK0454,EXT013,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,4,0,3,Pass,Low,Marketing operations
+CHK0455,EXT013,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,5,0,1,Pass,Low,Marketing operations
+CHK0456,EXT013,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,6,0,1,Pass,Low,Marketing operations
+CHK0457,EXT013,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,7,Pass,Low,Marketing operations
+CHK0458,EXT013,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,4,Pass,Low,Marketing operations
+CHK0459,EXT013,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,14,Fail,Medium,Marketing operations
+CHK0460,EXT013,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,54,Fail,Medium,Marketing operations
+CHK0461,EXT013,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,4,Pass,Low,Marketing operations
+CHK0462,EXT013,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,1,Pass,Low,Marketing operations
+CHK0463,EXT013,Marketing Automation,Definition,Definition check for metric or field definition is unclear,1,0,44,Fail,High,Marketing operations
+CHK0464,EXT013,Marketing Automation,Definition,Definition check for metric or field definition is unclear,2,0,8,Pass,Low,Marketing operations
+CHK0465,EXT013,Marketing Automation,Definition,Definition check for metric or field definition is unclear,3,0,8,Pass,Low,Marketing operations
+CHK0466,EXT013,Marketing Automation,Definition,Definition check for metric or field definition is unclear,4,0,5,Pass,Low,Marketing operations
+CHK0467,EXT013,Marketing Automation,Definition,Definition check for metric or field definition is unclear,5,0,10,Fail,High,Marketing operations
+CHK0468,EXT013,Marketing Automation,Definition,Definition check for metric or field definition is unclear,6,0,7,Pass,Low,Marketing operations
+CHK0469,EXT014,Marketing Automation,Completeness,Completeness check for missing required fields,1,9,5,Pass,Low,Marketing operations
+CHK0470,EXT014,Marketing Automation,Completeness,Completeness check for missing required fields,2,11,6,Pass,Low,Marketing operations
+CHK0471,EXT014,Marketing Automation,Completeness,Completeness check for missing required fields,3,1,4,Pass,Low,Marketing operations
+CHK0472,EXT014,Marketing Automation,Completeness,Completeness check for missing required fields,4,2,5,Pass,Low,Marketing operations
+CHK0473,EXT014,Marketing Automation,Completeness,Completeness check for missing required fields,5,11,7,Pass,Low,Marketing operations
+CHK0474,EXT014,Marketing Automation,Completeness,Completeness check for missing required fields,6,6,1,Pass,Low,Marketing operations
+CHK0475,EXT014,Marketing Automation,Validity,Validity check for values outside accepted business rules,1,0,3,Pass,Low,Marketing operations
+CHK0476,EXT014,Marketing Automation,Validity,Validity check for values outside accepted business rules,2,0,6,Pass,Low,Marketing operations
+CHK0477,EXT014,Marketing Automation,Validity,Validity check for values outside accepted business rules,3,0,6,Pass,Low,Marketing operations
+CHK0478,EXT014,Marketing Automation,Validity,Validity check for values outside accepted business rules,4,0,5,Pass,Low,Marketing operations
+CHK0479,EXT014,Marketing Automation,Validity,Validity check for values outside accepted business rules,5,0,2,Pass,Low,Marketing operations
+CHK0480,EXT014,Marketing Automation,Validity,Validity check for values outside accepted business rules,6,0,130,Fail,High,Marketing operations
+CHK0481,EXT014,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,1,0,5,Pass,Low,Marketing operations
+CHK0482,EXT014,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,2,0,2,Pass,Low,Marketing operations
+CHK0483,EXT014,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,3,0,2,Pass,Low,Marketing operations
+CHK0484,EXT014,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,4,0,2,Pass,Low,Marketing operations
+CHK0485,EXT014,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,5,0,1,Pass,Low,Marketing operations
+CHK0486,EXT014,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,6,0,7,Pass,Low,Marketing operations
+CHK0487,EXT014,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,1,0,7,Pass,Low,Marketing operations
+CHK0488,EXT014,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,2,0,5,Pass,Low,Marketing operations
+CHK0489,EXT014,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,3,0,5,Pass,Low,Marketing operations
+CHK0490,EXT014,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,4,0,113,Fail,Low,Marketing operations
+CHK0491,EXT014,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,5,0,4,Pass,Low,Marketing operations
+CHK0492,EXT014,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,6,0,5,Pass,Low,Marketing operations
+CHK0493,EXT014,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,4,Pass,Low,Marketing operations
+CHK0494,EXT014,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,0,Pass,Low,Marketing operations
+CHK0495,EXT014,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,19,Fail,High,Marketing operations
+CHK0496,EXT014,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,1,Pass,Low,Marketing operations
+CHK0497,EXT014,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,8,Pass,Low,Marketing operations
+CHK0498,EXT014,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,8,Pass,Low,Marketing operations
+CHK0499,EXT014,Marketing Automation,Definition,Definition check for metric or field definition is unclear,1,0,0,Pass,Low,Marketing operations
+CHK0500,EXT014,Marketing Automation,Definition,Definition check for metric or field definition is unclear,2,0,3,Pass,Low,Marketing operations
+CHK0501,EXT014,Marketing Automation,Definition,Definition check for metric or field definition is unclear,3,0,7,Pass,Low,Marketing operations
+CHK0502,EXT014,Marketing Automation,Definition,Definition check for metric or field definition is unclear,4,0,0,Pass,Low,Marketing operations
+CHK0503,EXT014,Marketing Automation,Definition,Definition check for metric or field definition is unclear,5,0,5,Pass,Low,Marketing operations
+CHK0504,EXT014,Marketing Automation,Definition,Definition check for metric or field definition is unclear,6,0,1,Pass,Low,Marketing operations
+CHK0505,EXT015,Marketing Automation,Completeness,Completeness check for missing required fields,1,0,2,Pass,Low,Marketing operations
+CHK0506,EXT015,Marketing Automation,Completeness,Completeness check for missing required fields,2,7,7,Pass,Low,Marketing operations
+CHK0507,EXT015,Marketing Automation,Completeness,Completeness check for missing required fields,3,5,2,Pass,Low,Marketing operations
+CHK0508,EXT015,Marketing Automation,Completeness,Completeness check for missing required fields,4,6,4,Pass,Low,Marketing operations
+CHK0509,EXT015,Marketing Automation,Completeness,Completeness check for missing required fields,5,10,5,Pass,Low,Marketing operations
+CHK0510,EXT015,Marketing Automation,Completeness,Completeness check for missing required fields,6,1,5,Pass,Low,Marketing operations
+CHK0511,EXT015,Marketing Automation,Validity,Validity check for values outside accepted business rules,1,0,8,Pass,Low,Marketing operations
+CHK0512,EXT015,Marketing Automation,Validity,Validity check for values outside accepted business rules,2,0,4,Pass,Low,Marketing operations
+CHK0513,EXT015,Marketing Automation,Validity,Validity check for values outside accepted business rules,3,0,2,Pass,Low,Marketing operations
+CHK0514,EXT015,Marketing Automation,Validity,Validity check for values outside accepted business rules,4,0,2,Pass,Low,Marketing operations
+CHK0515,EXT015,Marketing Automation,Validity,Validity check for values outside accepted business rules,5,0,4,Pass,Low,Marketing operations
+CHK0516,EXT015,Marketing Automation,Validity,Validity check for values outside accepted business rules,6,0,6,Pass,Low,Marketing operations
+CHK0517,EXT015,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,1,0,1,Pass,Low,Marketing operations
+CHK0518,EXT015,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,2,0,6,Pass,Low,Marketing operations
+CHK0519,EXT015,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,3,0,5,Pass,Low,Marketing operations
+CHK0520,EXT015,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,4,0,8,Pass,Low,Marketing operations
+CHK0521,EXT015,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,5,0,130,Fail,High,Marketing operations
+CHK0522,EXT015,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,6,0,5,Pass,Low,Marketing operations
+CHK0523,EXT015,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,1,0,3,Pass,Low,Marketing operations
+CHK0524,EXT015,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,2,0,7,Pass,Low,Marketing operations
+CHK0525,EXT015,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,3,0,39,Fail,Critical,Marketing operations
+CHK0526,EXT015,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,4,0,25,Fail,High,Marketing operations
+CHK0527,EXT015,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,5,0,8,Pass,Low,Marketing operations
+CHK0528,EXT015,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,6,0,8,Pass,Low,Marketing operations
+CHK0529,EXT015,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,33,Fail,Medium,Marketing operations
+CHK0530,EXT015,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,2,Pass,Low,Marketing operations
+CHK0531,EXT015,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,2,Pass,Low,Marketing operations
+CHK0532,EXT015,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,0,Pass,Low,Marketing operations
+CHK0533,EXT015,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,3,Pass,Low,Marketing operations
+CHK0534,EXT015,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,4,Pass,Low,Marketing operations
+CHK0535,EXT015,Marketing Automation,Definition,Definition check for metric or field definition is unclear,1,0,7,Pass,Low,Marketing operations
+CHK0536,EXT015,Marketing Automation,Definition,Definition check for metric or field definition is unclear,2,0,3,Pass,Low,Marketing operations
+CHK0537,EXT015,Marketing Automation,Definition,Definition check for metric or field definition is unclear,3,0,7,Pass,Low,Marketing operations
+CHK0538,EXT015,Marketing Automation,Definition,Definition check for metric or field definition is unclear,4,0,3,Pass,Low,Marketing operations
+CHK0539,EXT015,Marketing Automation,Definition,Definition check for metric or field definition is unclear,5,0,7,Pass,Low,Marketing operations
+CHK0540,EXT015,Marketing Automation,Definition,Definition check for metric or field definition is unclear,6,0,4,Pass,Low,Marketing operations
+CHK0541,EXT016,Marketing Automation,Completeness,Completeness check for missing required fields,1,8,8,Pass,Low,Marketing operations
+CHK0542,EXT016,Marketing Automation,Completeness,Completeness check for missing required fields,2,3,2,Pass,Low,Marketing operations
+CHK0543,EXT016,Marketing Automation,Completeness,Completeness check for missing required fields,3,4,2,Pass,Low,Marketing operations
+CHK0544,EXT016,Marketing Automation,Completeness,Completeness check for missing required fields,4,8,95,Fail,Medium,Marketing operations
+CHK0545,EXT016,Marketing Automation,Completeness,Completeness check for missing required fields,5,1,8,Pass,Low,Marketing operations
+CHK0546,EXT016,Marketing Automation,Completeness,Completeness check for missing required fields,6,4,2,Pass,Low,Marketing operations
+CHK0547,EXT016,Marketing Automation,Validity,Validity check for values outside accepted business rules,1,0,8,Pass,Low,Marketing operations
+CHK0548,EXT016,Marketing Automation,Validity,Validity check for values outside accepted business rules,2,0,56,Fail,Medium,Marketing operations
+CHK0549,EXT016,Marketing Automation,Validity,Validity check for values outside accepted business rules,3,0,5,Pass,Low,Marketing operations
+CHK0550,EXT016,Marketing Automation,Validity,Validity check for values outside accepted business rules,4,0,6,Pass,Low,Marketing operations
+CHK0551,EXT016,Marketing Automation,Validity,Validity check for values outside accepted business rules,5,0,60,Fail,Medium,Marketing operations
+CHK0552,EXT016,Marketing Automation,Validity,Validity check for values outside accepted business rules,6,0,1,Pass,Low,Marketing operations
+CHK0553,EXT016,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,1,0,0,Pass,Low,Marketing operations
+CHK0554,EXT016,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,2,0,1,Pass,Low,Marketing operations
+CHK0555,EXT016,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,3,0,5,Pass,Low,Marketing operations
+CHK0556,EXT016,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,4,0,2,Pass,Low,Marketing operations
+CHK0557,EXT016,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,5,0,120,Fail,Critical,Marketing operations
+CHK0558,EXT016,Marketing Automation,Uniqueness,Uniqueness check for duplicate business keys,6,0,2,Pass,Low,Marketing operations
+CHK0559,EXT016,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,1,0,7,Pass,Low,Marketing operations
+CHK0560,EXT016,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,2,0,0,Pass,Low,Marketing operations
+CHK0561,EXT016,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,3,0,0,Pass,Low,Marketing operations
+CHK0562,EXT016,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,4,0,2,Pass,Low,Marketing operations
+CHK0563,EXT016,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,5,0,8,Pass,Low,Marketing operations
+CHK0564,EXT016,Marketing Automation,Timeliness,Timeliness check for late refresh or stale extract,6,0,4,Pass,Low,Marketing operations
+CHK0565,EXT016,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,1,Pass,Low,Marketing operations
+CHK0566,EXT016,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,117,Fail,Medium,Marketing operations
+CHK0567,EXT016,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,127,Fail,High,Marketing operations
+CHK0568,EXT016,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,0,Pass,Low,Marketing operations
+CHK0569,EXT016,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,3,Pass,Low,Marketing operations
+CHK0570,EXT016,Marketing Automation,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,4,Pass,Low,Marketing operations
+CHK0571,EXT016,Marketing Automation,Definition,Definition check for metric or field definition is unclear,1,0,5,Pass,Low,Marketing operations
+CHK0572,EXT016,Marketing Automation,Definition,Definition check for metric or field definition is unclear,2,0,6,Pass,Low,Marketing operations
+CHK0573,EXT016,Marketing Automation,Definition,Definition check for metric or field definition is unclear,3,0,1,Pass,Low,Marketing operations
+CHK0574,EXT016,Marketing Automation,Definition,Definition check for metric or field definition is unclear,4,0,5,Pass,Low,Marketing operations
+CHK0575,EXT016,Marketing Automation,Definition,Definition check for metric or field definition is unclear,5,0,129,Fail,Medium,Marketing operations
+CHK0576,EXT016,Marketing Automation,Definition,Definition check for metric or field definition is unclear,6,0,8,Pass,Low,Marketing operations
+CHK0577,EXT017,Product Analytics,Completeness,Completeness check for missing required fields,1,7,6,Pass,Low,Product operations
+CHK0578,EXT017,Product Analytics,Completeness,Completeness check for missing required fields,2,4,95,Fail,Medium,Product operations
+CHK0579,EXT017,Product Analytics,Completeness,Completeness check for missing required fields,3,12,5,Pass,Low,Product operations
+CHK0580,EXT017,Product Analytics,Completeness,Completeness check for missing required fields,4,12,26,Fail,Medium,Product operations
+CHK0581,EXT017,Product Analytics,Completeness,Completeness check for missing required fields,5,2,5,Pass,Low,Product operations
+CHK0582,EXT017,Product Analytics,Completeness,Completeness check for missing required fields,6,12,44,Fail,Medium,Product operations
+CHK0583,EXT017,Product Analytics,Validity,Validity check for values outside accepted business rules,1,0,7,Pass,Low,Product operations
+CHK0584,EXT017,Product Analytics,Validity,Validity check for values outside accepted business rules,2,0,2,Pass,Low,Product operations
+CHK0585,EXT017,Product Analytics,Validity,Validity check for values outside accepted business rules,3,0,117,Fail,High,Product operations
+CHK0586,EXT017,Product Analytics,Validity,Validity check for values outside accepted business rules,4,0,51,Fail,Medium,Product operations
+CHK0587,EXT017,Product Analytics,Validity,Validity check for values outside accepted business rules,5,0,5,Pass,Low,Product operations
+CHK0588,EXT017,Product Analytics,Validity,Validity check for values outside accepted business rules,6,0,8,Pass,Low,Product operations
+CHK0589,EXT017,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,1,0,8,Pass,Low,Product operations
+CHK0590,EXT017,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,2,0,0,Pass,Low,Product operations
+CHK0591,EXT017,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,3,0,3,Pass,Low,Product operations
+CHK0592,EXT017,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,4,0,0,Pass,Low,Product operations
+CHK0593,EXT017,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,5,0,5,Pass,Low,Product operations
+CHK0594,EXT017,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,6,0,5,Pass,Low,Product operations
+CHK0595,EXT017,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,1,0,6,Pass,Low,Product operations
+CHK0596,EXT017,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,2,0,6,Pass,Low,Product operations
+CHK0597,EXT017,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,3,0,2,Pass,Low,Product operations
+CHK0598,EXT017,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,4,0,7,Pass,Low,Product operations
+CHK0599,EXT017,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,5,0,8,Pass,Low,Product operations
+CHK0600,EXT017,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,6,0,1,Pass,Low,Product operations
+CHK0601,EXT017,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,1,Pass,Low,Product operations
+CHK0602,EXT017,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,2,Pass,Low,Product operations
+CHK0603,EXT017,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,5,Pass,Low,Product operations
+CHK0604,EXT017,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,75,Fail,Medium,Product operations
+CHK0605,EXT017,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,6,Pass,Low,Product operations
+CHK0606,EXT017,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,7,Pass,Low,Product operations
+CHK0607,EXT017,Product Analytics,Definition,Definition check for metric or field definition is unclear,1,0,0,Pass,Low,Product operations
+CHK0608,EXT017,Product Analytics,Definition,Definition check for metric or field definition is unclear,2,0,5,Pass,Low,Product operations
+CHK0609,EXT017,Product Analytics,Definition,Definition check for metric or field definition is unclear,3,0,6,Pass,Low,Product operations
+CHK0610,EXT017,Product Analytics,Definition,Definition check for metric or field definition is unclear,4,0,0,Pass,Low,Product operations
+CHK0611,EXT017,Product Analytics,Definition,Definition check for metric or field definition is unclear,5,0,6,Pass,Low,Product operations
+CHK0612,EXT017,Product Analytics,Definition,Definition check for metric or field definition is unclear,6,0,2,Pass,Low,Product operations
+CHK0613,EXT018,Product Analytics,Completeness,Completeness check for missing required fields,1,9,2,Pass,Low,Product operations
+CHK0614,EXT018,Product Analytics,Completeness,Completeness check for missing required fields,2,0,7,Pass,Low,Product operations
+CHK0615,EXT018,Product Analytics,Completeness,Completeness check for missing required fields,3,5,93,Fail,Medium,Product operations
+CHK0616,EXT018,Product Analytics,Completeness,Completeness check for missing required fields,4,9,0,Pass,Low,Product operations
+CHK0617,EXT018,Product Analytics,Completeness,Completeness check for missing required fields,5,5,94,Fail,Medium,Product operations
+CHK0618,EXT018,Product Analytics,Completeness,Completeness check for missing required fields,6,9,1,Pass,Low,Product operations
+CHK0619,EXT018,Product Analytics,Validity,Validity check for values outside accepted business rules,1,0,80,Fail,Medium,Product operations
+CHK0620,EXT018,Product Analytics,Validity,Validity check for values outside accepted business rules,2,0,3,Pass,Low,Product operations
+CHK0621,EXT018,Product Analytics,Validity,Validity check for values outside accepted business rules,3,0,0,Pass,Low,Product operations
+CHK0622,EXT018,Product Analytics,Validity,Validity check for values outside accepted business rules,4,0,7,Pass,Low,Product operations
+CHK0623,EXT018,Product Analytics,Validity,Validity check for values outside accepted business rules,5,0,8,Pass,Low,Product operations
+CHK0624,EXT018,Product Analytics,Validity,Validity check for values outside accepted business rules,6,0,114,Fail,High,Product operations
+CHK0625,EXT018,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,1,0,4,Pass,Low,Product operations
+CHK0626,EXT018,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,2,0,7,Pass,Low,Product operations
+CHK0627,EXT018,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,3,0,2,Pass,Low,Product operations
+CHK0628,EXT018,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,4,0,7,Pass,Low,Product operations
+CHK0629,EXT018,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,5,0,7,Pass,Low,Product operations
+CHK0630,EXT018,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,6,0,5,Pass,Low,Product operations
+CHK0631,EXT018,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,1,0,1,Pass,Low,Product operations
+CHK0632,EXT018,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,2,0,4,Pass,Low,Product operations
+CHK0633,EXT018,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,3,0,2,Pass,Low,Product operations
+CHK0634,EXT018,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,4,0,2,Pass,Low,Product operations
+CHK0635,EXT018,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,5,0,8,Pass,Low,Product operations
+CHK0636,EXT018,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,6,0,35,Fail,Critical,Product operations
+CHK0637,EXT018,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,7,Pass,Low,Product operations
+CHK0638,EXT018,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,94,Fail,Medium,Product operations
+CHK0639,EXT018,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,8,Pass,Low,Product operations
+CHK0640,EXT018,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,16,Fail,Critical,Product operations
+CHK0641,EXT018,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,7,Pass,Low,Product operations
+CHK0642,EXT018,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,6,Pass,Low,Product operations
+CHK0643,EXT018,Product Analytics,Definition,Definition check for metric or field definition is unclear,1,0,1,Pass,Low,Product operations
+CHK0644,EXT018,Product Analytics,Definition,Definition check for metric or field definition is unclear,2,0,5,Pass,Low,Product operations
+CHK0645,EXT018,Product Analytics,Definition,Definition check for metric or field definition is unclear,3,0,7,Pass,Low,Product operations
+CHK0646,EXT018,Product Analytics,Definition,Definition check for metric or field definition is unclear,4,0,8,Pass,Low,Product operations
+CHK0647,EXT018,Product Analytics,Definition,Definition check for metric or field definition is unclear,5,0,8,Pass,Low,Product operations
+CHK0648,EXT018,Product Analytics,Definition,Definition check for metric or field definition is unclear,6,0,2,Pass,Low,Product operations
+CHK0649,EXT019,Product Analytics,Completeness,Completeness check for missing required fields,1,6,2,Pass,Low,Product operations
+CHK0650,EXT019,Product Analytics,Completeness,Completeness check for missing required fields,2,1,0,Pass,Low,Product operations
+CHK0651,EXT019,Product Analytics,Completeness,Completeness check for missing required fields,3,2,4,Pass,Low,Product operations
+CHK0652,EXT019,Product Analytics,Completeness,Completeness check for missing required fields,4,5,57,Fail,Critical,Product operations
+CHK0653,EXT019,Product Analytics,Completeness,Completeness check for missing required fields,5,4,8,Pass,Low,Product operations
+CHK0654,EXT019,Product Analytics,Completeness,Completeness check for missing required fields,6,3,4,Pass,Low,Product operations
+CHK0655,EXT019,Product Analytics,Validity,Validity check for values outside accepted business rules,1,0,8,Pass,Low,Product operations
+CHK0656,EXT019,Product Analytics,Validity,Validity check for values outside accepted business rules,2,0,4,Pass,Low,Product operations
+CHK0657,EXT019,Product Analytics,Validity,Validity check for values outside accepted business rules,3,0,1,Pass,Low,Product operations
+CHK0658,EXT019,Product Analytics,Validity,Validity check for values outside accepted business rules,4,0,2,Pass,Low,Product operations
+CHK0659,EXT019,Product Analytics,Validity,Validity check for values outside accepted business rules,5,0,2,Pass,Low,Product operations
+CHK0660,EXT019,Product Analytics,Validity,Validity check for values outside accepted business rules,6,0,86,Fail,High,Product operations
+CHK0661,EXT019,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,1,0,0,Pass,Low,Product operations
+CHK0662,EXT019,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,2,0,0,Pass,Low,Product operations
+CHK0663,EXT019,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,3,0,67,Fail,Critical,Product operations
+CHK0664,EXT019,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,4,0,6,Pass,Low,Product operations
+CHK0665,EXT019,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,5,0,0,Pass,Low,Product operations
+CHK0666,EXT019,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,6,0,8,Pass,Low,Product operations
+CHK0667,EXT019,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,1,0,123,Fail,Critical,Product operations
+CHK0668,EXT019,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,2,0,103,Fail,High,Product operations
+CHK0669,EXT019,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,3,0,15,Fail,Low,Product operations
+CHK0670,EXT019,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,4,0,118,Fail,Medium,Product operations
+CHK0671,EXT019,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,5,0,80,Fail,High,Product operations
+CHK0672,EXT019,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,6,0,5,Pass,Low,Product operations
+CHK0673,EXT019,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,5,Pass,Low,Product operations
+CHK0674,EXT019,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,2,Pass,Low,Product operations
+CHK0675,EXT019,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,8,Pass,Low,Product operations
+CHK0676,EXT019,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,5,Pass,Low,Product operations
+CHK0677,EXT019,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,1,Pass,Low,Product operations
+CHK0678,EXT019,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,3,Pass,Low,Product operations
+CHK0679,EXT019,Product Analytics,Definition,Definition check for metric or field definition is unclear,1,0,98,Fail,Low,Product operations
+CHK0680,EXT019,Product Analytics,Definition,Definition check for metric or field definition is unclear,2,0,6,Pass,Low,Product operations
+CHK0681,EXT019,Product Analytics,Definition,Definition check for metric or field definition is unclear,3,0,2,Pass,Low,Product operations
+CHK0682,EXT019,Product Analytics,Definition,Definition check for metric or field definition is unclear,4,0,5,Pass,Low,Product operations
+CHK0683,EXT019,Product Analytics,Definition,Definition check for metric or field definition is unclear,5,0,2,Pass,Low,Product operations
+CHK0684,EXT019,Product Analytics,Definition,Definition check for metric or field definition is unclear,6,0,8,Pass,Low,Product operations
+CHK0685,EXT020,Product Analytics,Completeness,Completeness check for missing required fields,1,7,4,Pass,Low,Product operations
+CHK0686,EXT020,Product Analytics,Completeness,Completeness check for missing required fields,2,7,129,Fail,Critical,Product operations
+CHK0687,EXT020,Product Analytics,Completeness,Completeness check for missing required fields,3,9,3,Pass,Low,Product operations
+CHK0688,EXT020,Product Analytics,Completeness,Completeness check for missing required fields,4,4,0,Pass,Low,Product operations
+CHK0689,EXT020,Product Analytics,Completeness,Completeness check for missing required fields,5,4,7,Pass,Low,Product operations
+CHK0690,EXT020,Product Analytics,Completeness,Completeness check for missing required fields,6,6,1,Pass,Low,Product operations
+CHK0691,EXT020,Product Analytics,Validity,Validity check for values outside accepted business rules,1,0,93,Fail,Medium,Product operations
+CHK0692,EXT020,Product Analytics,Validity,Validity check for values outside accepted business rules,2,0,5,Pass,Low,Product operations
+CHK0693,EXT020,Product Analytics,Validity,Validity check for values outside accepted business rules,3,0,49,Fail,Low,Product operations
+CHK0694,EXT020,Product Analytics,Validity,Validity check for values outside accepted business rules,4,0,4,Pass,Low,Product operations
+CHK0695,EXT020,Product Analytics,Validity,Validity check for values outside accepted business rules,5,0,71,Fail,Medium,Product operations
+CHK0696,EXT020,Product Analytics,Validity,Validity check for values outside accepted business rules,6,0,1,Pass,Low,Product operations
+CHK0697,EXT020,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,1,0,95,Fail,Low,Product operations
+CHK0698,EXT020,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,2,0,5,Pass,Low,Product operations
+CHK0699,EXT020,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,3,0,5,Pass,Low,Product operations
+CHK0700,EXT020,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,4,0,3,Pass,Low,Product operations
+CHK0701,EXT020,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,5,0,6,Pass,Low,Product operations
+CHK0702,EXT020,Product Analytics,Uniqueness,Uniqueness check for duplicate business keys,6,0,0,Pass,Low,Product operations
+CHK0703,EXT020,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,1,0,121,Fail,High,Product operations
+CHK0704,EXT020,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,2,0,2,Pass,Low,Product operations
+CHK0705,EXT020,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,3,0,8,Pass,Low,Product operations
+CHK0706,EXT020,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,4,0,81,Fail,Critical,Product operations
+CHK0707,EXT020,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,5,0,76,Fail,Critical,Product operations
+CHK0708,EXT020,Product Analytics,Timeliness,Timeliness check for late refresh or stale extract,6,0,8,Pass,Low,Product operations
+CHK0709,EXT020,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,8,Pass,Low,Product operations
+CHK0710,EXT020,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,4,Pass,Low,Product operations
+CHK0711,EXT020,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,0,Pass,Low,Product operations
+CHK0712,EXT020,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,1,Pass,Low,Product operations
+CHK0713,EXT020,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,4,Pass,Low,Product operations
+CHK0714,EXT020,Product Analytics,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,0,Pass,Low,Product operations
+CHK0715,EXT020,Product Analytics,Definition,Definition check for metric or field definition is unclear,1,0,4,Pass,Low,Product operations
+CHK0716,EXT020,Product Analytics,Definition,Definition check for metric or field definition is unclear,2,0,3,Pass,Low,Product operations
+CHK0717,EXT020,Product Analytics,Definition,Definition check for metric or field definition is unclear,3,0,7,Pass,Low,Product operations
+CHK0718,EXT020,Product Analytics,Definition,Definition check for metric or field definition is unclear,4,0,97,Fail,High,Product operations
+CHK0719,EXT020,Product Analytics,Definition,Definition check for metric or field definition is unclear,5,0,8,Fail,High,Product operations
+CHK0720,EXT020,Product Analytics,Definition,Definition check for metric or field definition is unclear,6,0,1,Pass,Low,Product operations
+CHK0721,EXT021,HRIS,Completeness,Completeness check for missing required fields,1,2,107,Fail,Medium,People operations
+CHK0722,EXT021,HRIS,Completeness,Completeness check for missing required fields,2,6,3,Pass,Low,People operations
+CHK0723,EXT021,HRIS,Completeness,Completeness check for missing required fields,3,11,7,Pass,Low,People operations
+CHK0724,EXT021,HRIS,Completeness,Completeness check for missing required fields,4,8,2,Pass,Low,People operations
+CHK0725,EXT021,HRIS,Completeness,Completeness check for missing required fields,5,8,122,Fail,Medium,People operations
+CHK0726,EXT021,HRIS,Completeness,Completeness check for missing required fields,6,7,2,Pass,Low,People operations
+CHK0727,EXT021,HRIS,Validity,Validity check for values outside accepted business rules,1,0,5,Pass,Low,People operations
+CHK0728,EXT021,HRIS,Validity,Validity check for values outside accepted business rules,2,0,4,Pass,Low,People operations
+CHK0729,EXT021,HRIS,Validity,Validity check for values outside accepted business rules,3,0,3,Pass,Low,People operations
+CHK0730,EXT021,HRIS,Validity,Validity check for values outside accepted business rules,4,0,4,Pass,Low,People operations
+CHK0731,EXT021,HRIS,Validity,Validity check for values outside accepted business rules,5,0,3,Pass,Low,People operations
+CHK0732,EXT021,HRIS,Validity,Validity check for values outside accepted business rules,6,0,4,Pass,Low,People operations
+CHK0733,EXT021,HRIS,Uniqueness,Uniqueness check for duplicate business keys,1,0,3,Pass,Low,People operations
+CHK0734,EXT021,HRIS,Uniqueness,Uniqueness check for duplicate business keys,2,0,7,Pass,Low,People operations
+CHK0735,EXT021,HRIS,Uniqueness,Uniqueness check for duplicate business keys,3,0,5,Pass,Low,People operations
+CHK0736,EXT021,HRIS,Uniqueness,Uniqueness check for duplicate business keys,4,0,4,Pass,Low,People operations
+CHK0737,EXT021,HRIS,Uniqueness,Uniqueness check for duplicate business keys,5,0,8,Pass,Low,People operations
+CHK0738,EXT021,HRIS,Uniqueness,Uniqueness check for duplicate business keys,6,0,6,Pass,Low,People operations
+CHK0739,EXT021,HRIS,Timeliness,Timeliness check for late refresh or stale extract,1,0,2,Pass,Low,People operations
+CHK0740,EXT021,HRIS,Timeliness,Timeliness check for late refresh or stale extract,2,0,4,Pass,Low,People operations
+CHK0741,EXT021,HRIS,Timeliness,Timeliness check for late refresh or stale extract,3,0,1,Pass,Low,People operations
+CHK0742,EXT021,HRIS,Timeliness,Timeliness check for late refresh or stale extract,4,0,7,Pass,Low,People operations
+CHK0743,EXT021,HRIS,Timeliness,Timeliness check for late refresh or stale extract,5,0,7,Pass,Low,People operations
+CHK0744,EXT021,HRIS,Timeliness,Timeliness check for late refresh or stale extract,6,0,69,Fail,High,People operations
+CHK0745,EXT021,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,4,Pass,Low,People operations
+CHK0746,EXT021,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,61,Fail,High,People operations
+CHK0747,EXT021,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,8,Pass,Low,People operations
+CHK0748,EXT021,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,25,Fail,Medium,People operations
+CHK0749,EXT021,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,7,Pass,Low,People operations
+CHK0750,EXT021,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,1,Fail,High,People operations
+CHK0751,EXT021,HRIS,Definition,Definition check for metric or field definition is unclear,1,0,2,Pass,Low,People operations
+CHK0752,EXT021,HRIS,Definition,Definition check for metric or field definition is unclear,2,0,7,Pass,Low,People operations
+CHK0753,EXT021,HRIS,Definition,Definition check for metric or field definition is unclear,3,0,3,Pass,Low,People operations
+CHK0754,EXT021,HRIS,Definition,Definition check for metric or field definition is unclear,4,0,4,Pass,Low,People operations
+CHK0755,EXT021,HRIS,Definition,Definition check for metric or field definition is unclear,5,0,0,Pass,Low,People operations
+CHK0756,EXT021,HRIS,Definition,Definition check for metric or field definition is unclear,6,0,1,Pass,Low,People operations
+CHK0757,EXT022,HRIS,Completeness,Completeness check for missing required fields,1,8,3,Pass,Low,People operations
+CHK0758,EXT022,HRIS,Completeness,Completeness check for missing required fields,2,2,0,Pass,Low,People operations
+CHK0759,EXT022,HRIS,Completeness,Completeness check for missing required fields,3,0,2,Pass,Low,People operations
+CHK0760,EXT022,HRIS,Completeness,Completeness check for missing required fields,4,12,6,Pass,Low,People operations
+CHK0761,EXT022,HRIS,Completeness,Completeness check for missing required fields,5,0,4,Pass,Low,People operations
+CHK0762,EXT022,HRIS,Completeness,Completeness check for missing required fields,6,5,27,Fail,High,People operations
+CHK0763,EXT022,HRIS,Validity,Validity check for values outside accepted business rules,1,0,8,Pass,Low,People operations
+CHK0764,EXT022,HRIS,Validity,Validity check for values outside accepted business rules,2,0,2,Pass,Low,People operations
+CHK0765,EXT022,HRIS,Validity,Validity check for values outside accepted business rules,3,0,7,Pass,Low,People operations
+CHK0766,EXT022,HRIS,Validity,Validity check for values outside accepted business rules,4,0,1,Pass,Low,People operations
+CHK0767,EXT022,HRIS,Validity,Validity check for values outside accepted business rules,5,0,7,Pass,Low,People operations
+CHK0768,EXT022,HRIS,Validity,Validity check for values outside accepted business rules,6,0,2,Pass,Low,People operations
+CHK0769,EXT022,HRIS,Uniqueness,Uniqueness check for duplicate business keys,1,0,75,Fail,Medium,People operations
+CHK0770,EXT022,HRIS,Uniqueness,Uniqueness check for duplicate business keys,2,0,3,Pass,Low,People operations
+CHK0771,EXT022,HRIS,Uniqueness,Uniqueness check for duplicate business keys,3,0,6,Pass,Low,People operations
+CHK0772,EXT022,HRIS,Uniqueness,Uniqueness check for duplicate business keys,4,0,8,Pass,Low,People operations
+CHK0773,EXT022,HRIS,Uniqueness,Uniqueness check for duplicate business keys,5,0,6,Pass,Low,People operations
+CHK0774,EXT022,HRIS,Uniqueness,Uniqueness check for duplicate business keys,6,0,2,Pass,Low,People operations
+CHK0775,EXT022,HRIS,Timeliness,Timeliness check for late refresh or stale extract,1,0,7,Pass,Low,People operations
+CHK0776,EXT022,HRIS,Timeliness,Timeliness check for late refresh or stale extract,2,0,3,Pass,Low,People operations
+CHK0777,EXT022,HRIS,Timeliness,Timeliness check for late refresh or stale extract,3,0,114,Fail,Medium,People operations
+CHK0778,EXT022,HRIS,Timeliness,Timeliness check for late refresh or stale extract,4,0,5,Pass,Low,People operations
+CHK0779,EXT022,HRIS,Timeliness,Timeliness check for late refresh or stale extract,5,0,0,Pass,Low,People operations
+CHK0780,EXT022,HRIS,Timeliness,Timeliness check for late refresh or stale extract,6,0,5,Pass,Low,People operations
+CHK0781,EXT022,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,0,Pass,Low,People operations
+CHK0782,EXT022,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,7,Pass,Low,People operations
+CHK0783,EXT022,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,6,Pass,Low,People operations
+CHK0784,EXT022,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,4,Pass,Low,People operations
+CHK0785,EXT022,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,4,Pass,Low,People operations
+CHK0786,EXT022,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,3,Pass,Low,People operations
+CHK0787,EXT022,HRIS,Definition,Definition check for metric or field definition is unclear,1,0,2,Pass,Low,People operations
+CHK0788,EXT022,HRIS,Definition,Definition check for metric or field definition is unclear,2,0,7,Pass,Low,People operations
+CHK0789,EXT022,HRIS,Definition,Definition check for metric or field definition is unclear,3,0,5,Pass,Low,People operations
+CHK0790,EXT022,HRIS,Definition,Definition check for metric or field definition is unclear,4,0,8,Pass,Low,People operations
+CHK0791,EXT022,HRIS,Definition,Definition check for metric or field definition is unclear,5,0,8,Pass,Low,People operations
+CHK0792,EXT022,HRIS,Definition,Definition check for metric or field definition is unclear,6,0,3,Pass,Low,People operations
+CHK0793,EXT023,HRIS,Completeness,Completeness check for missing required fields,1,8,1,Pass,Low,People operations
+CHK0794,EXT023,HRIS,Completeness,Completeness check for missing required fields,2,1,5,Pass,Low,People operations
+CHK0795,EXT023,HRIS,Completeness,Completeness check for missing required fields,3,0,1,Pass,Low,People operations
+CHK0796,EXT023,HRIS,Completeness,Completeness check for missing required fields,4,3,8,Pass,Low,People operations
+CHK0797,EXT023,HRIS,Completeness,Completeness check for missing required fields,5,2,2,Pass,Low,People operations
+CHK0798,EXT023,HRIS,Completeness,Completeness check for missing required fields,6,7,8,Pass,Low,People operations
+CHK0799,EXT023,HRIS,Validity,Validity check for values outside accepted business rules,1,0,125,Fail,Medium,People operations
+CHK0800,EXT023,HRIS,Validity,Validity check for values outside accepted business rules,2,0,14,Fail,Medium,People operations
+CHK0801,EXT023,HRIS,Validity,Validity check for values outside accepted business rules,3,0,8,Pass,Low,People operations
+CHK0802,EXT023,HRIS,Validity,Validity check for values outside accepted business rules,4,0,0,Pass,Low,People operations
+CHK0803,EXT023,HRIS,Validity,Validity check for values outside accepted business rules,5,0,4,Pass,Low,People operations
+CHK0804,EXT023,HRIS,Validity,Validity check for values outside accepted business rules,6,0,6,Pass,Low,People operations
+CHK0805,EXT023,HRIS,Uniqueness,Uniqueness check for duplicate business keys,1,0,0,Pass,Low,People operations
+CHK0806,EXT023,HRIS,Uniqueness,Uniqueness check for duplicate business keys,2,0,1,Pass,Low,People operations
+CHK0807,EXT023,HRIS,Uniqueness,Uniqueness check for duplicate business keys,3,0,16,Fail,Medium,People operations
+CHK0808,EXT023,HRIS,Uniqueness,Uniqueness check for duplicate business keys,4,0,0,Pass,Low,People operations
+CHK0809,EXT023,HRIS,Uniqueness,Uniqueness check for duplicate business keys,5,0,1,Pass,Low,People operations
+CHK0810,EXT023,HRIS,Uniqueness,Uniqueness check for duplicate business keys,6,0,7,Pass,Low,People operations
+CHK0811,EXT023,HRIS,Timeliness,Timeliness check for late refresh or stale extract,1,0,34,Fail,Medium,People operations
+CHK0812,EXT023,HRIS,Timeliness,Timeliness check for late refresh or stale extract,2,0,6,Pass,Low,People operations
+CHK0813,EXT023,HRIS,Timeliness,Timeliness check for late refresh or stale extract,3,0,6,Pass,Low,People operations
+CHK0814,EXT023,HRIS,Timeliness,Timeliness check for late refresh or stale extract,4,0,6,Pass,Low,People operations
+CHK0815,EXT023,HRIS,Timeliness,Timeliness check for late refresh or stale extract,5,0,8,Pass,Low,People operations
+CHK0816,EXT023,HRIS,Timeliness,Timeliness check for late refresh or stale extract,6,0,30,Fail,High,People operations
+CHK0817,EXT023,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,8,Pass,Low,People operations
+CHK0818,EXT023,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,2,Pass,Low,People operations
+CHK0819,EXT023,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,3,Pass,Low,People operations
+CHK0820,EXT023,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,0,Pass,Low,People operations
+CHK0821,EXT023,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,7,Pass,Low,People operations
+CHK0822,EXT023,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,8,Pass,Low,People operations
+CHK0823,EXT023,HRIS,Definition,Definition check for metric or field definition is unclear,1,0,6,Pass,Low,People operations
+CHK0824,EXT023,HRIS,Definition,Definition check for metric or field definition is unclear,2,0,3,Pass,Low,People operations
+CHK0825,EXT023,HRIS,Definition,Definition check for metric or field definition is unclear,3,0,2,Pass,Low,People operations
+CHK0826,EXT023,HRIS,Definition,Definition check for metric or field definition is unclear,4,0,1,Pass,Low,People operations
+CHK0827,EXT023,HRIS,Definition,Definition check for metric or field definition is unclear,5,0,4,Fail,High,People operations
+CHK0828,EXT023,HRIS,Definition,Definition check for metric or field definition is unclear,6,0,1,Pass,Low,People operations
+CHK0829,EXT024,HRIS,Completeness,Completeness check for missing required fields,1,3,12,Fail,Low,People operations
+CHK0830,EXT024,HRIS,Completeness,Completeness check for missing required fields,2,7,6,Pass,Low,People operations
+CHK0831,EXT024,HRIS,Completeness,Completeness check for missing required fields,3,2,14,Fail,Medium,People operations
+CHK0832,EXT024,HRIS,Completeness,Completeness check for missing required fields,4,3,4,Pass,Low,People operations
+CHK0833,EXT024,HRIS,Completeness,Completeness check for missing required fields,5,9,5,Pass,Low,People operations
+CHK0834,EXT024,HRIS,Completeness,Completeness check for missing required fields,6,3,5,Pass,Low,People operations
+CHK0835,EXT024,HRIS,Validity,Validity check for values outside accepted business rules,1,0,2,Pass,Low,People operations
+CHK0836,EXT024,HRIS,Validity,Validity check for values outside accepted business rules,2,0,8,Pass,Low,People operations
+CHK0837,EXT024,HRIS,Validity,Validity check for values outside accepted business rules,3,0,15,Fail,Medium,People operations
+CHK0838,EXT024,HRIS,Validity,Validity check for values outside accepted business rules,4,0,2,Pass,Low,People operations
+CHK0839,EXT024,HRIS,Validity,Validity check for values outside accepted business rules,5,0,6,Pass,Low,People operations
+CHK0840,EXT024,HRIS,Validity,Validity check for values outside accepted business rules,6,0,0,Pass,Low,People operations
+CHK0841,EXT024,HRIS,Uniqueness,Uniqueness check for duplicate business keys,1,0,6,Pass,Low,People operations
+CHK0842,EXT024,HRIS,Uniqueness,Uniqueness check for duplicate business keys,2,0,5,Pass,Low,People operations
+CHK0843,EXT024,HRIS,Uniqueness,Uniqueness check for duplicate business keys,3,0,6,Pass,Low,People operations
+CHK0844,EXT024,HRIS,Uniqueness,Uniqueness check for duplicate business keys,4,0,121,Fail,Medium,People operations
+CHK0845,EXT024,HRIS,Uniqueness,Uniqueness check for duplicate business keys,5,0,3,Pass,Low,People operations
+CHK0846,EXT024,HRIS,Uniqueness,Uniqueness check for duplicate business keys,6,0,2,Pass,Low,People operations
+CHK0847,EXT024,HRIS,Timeliness,Timeliness check for late refresh or stale extract,1,0,0,Pass,Low,People operations
+CHK0848,EXT024,HRIS,Timeliness,Timeliness check for late refresh or stale extract,2,0,6,Pass,Low,People operations
+CHK0849,EXT024,HRIS,Timeliness,Timeliness check for late refresh or stale extract,3,0,2,Pass,Low,People operations
+CHK0850,EXT024,HRIS,Timeliness,Timeliness check for late refresh or stale extract,4,0,4,Pass,Low,People operations
+CHK0851,EXT024,HRIS,Timeliness,Timeliness check for late refresh or stale extract,5,0,115,Fail,High,People operations
+CHK0852,EXT024,HRIS,Timeliness,Timeliness check for late refresh or stale extract,6,0,1,Pass,Low,People operations
+CHK0853,EXT024,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,1,0,3,Pass,Low,People operations
+CHK0854,EXT024,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,2,0,10,Fail,Medium,People operations
+CHK0855,EXT024,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,3,0,3,Pass,Low,People operations
+CHK0856,EXT024,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,4,0,8,Pass,Low,People operations
+CHK0857,EXT024,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,5,0,85,Fail,Medium,People operations
+CHK0858,EXT024,HRIS,Reconciliation,Reconciliation check for source total does not tie to control total,6,0,0,Pass,Low,People operations
+CHK0859,EXT024,HRIS,Definition,Definition check for metric or field definition is unclear,1,0,3,Pass,Low,People operations
+CHK0860,EXT024,HRIS,Definition,Definition check for metric or field definition is unclear,2,0,1,Pass,Low,People operations
+CHK0861,EXT024,HRIS,Definition,Definition check for metric or field definition is unclear,3,0,7,Pass,Low,People operations
+CHK0862,EXT024,HRIS,Definition,Definition check for metric or field definition is unclear,4,0,3,Pass,Low,People operations
+CHK0863,EXT024,HRIS,Definition,Definition check for metric or field definition is unclear,5,0,3,Pass,Low,People operations
+CHK0864,EXT024,HRIS,Definition,Definition check for metric or field definition is unclear,6,0,4,Pass,Low,People operations

@@ -1,0 +1,25 @@
+extract_id,source_system,extract_name,business_owner,primary_purpose,grain,refresh_cadence,row_count,missing_rate,duplicate_rate,stale_days,schema_change_flag,trust_score
+EXT001,CRM,CRM User Day Extract 1,Sales operations,Account and opportunity reporting,user_day,Daily,5078,0.051,0.0207,3,0,80.7
+EXT002,CRM,CRM Account Day Extract 2,Sales operations,Account and opportunity reporting,account_day,Weekly,5965,0.0573,0.0374,3,0,78.9
+EXT003,CRM,CRM Order Line Extract 3,Sales operations,Account and opportunity reporting,order_line,Weekly,73226,0.0269,0.0307,1,0,85.6
+EXT004,CRM,CRM Account Day Extract 4,Sales operations,Account and opportunity reporting,account_day,Daily,38221,0.0837,0.0439,6,0,70.8
+EXT005,ERP,ERP Lead Extract 1,Finance operations,"Order, invoice, and revenue reporting",lead,Daily,46882,0.0164,0.01,1,0,84.1
+EXT006,ERP,ERP Order Line Extract 2,Finance operations,"Order, invoice, and revenue reporting",order_line,Daily,49200,0.028,0.0121,1,1,76.4
+EXT007,ERP,ERP Ticket Extract 3,Finance operations,"Order, invoice, and revenue reporting",ticket,Daily,32312,0.0694,0.0251,0,1,73.7
+EXT008,ERP,ERP Order Line Extract 4,Finance operations,"Order, invoice, and revenue reporting",order_line,Daily,11158,0.062,0.0244,2,0,77.3
+EXT009,Support Desk,Support Desk Ticket Extract 1,Customer success,Ticket volume and SLA reporting,ticket,Daily,30585,0.0334,0.0054,2,1,70.7
+EXT010,Support Desk,Support Desk Order Line Extract 2,Customer success,Ticket volume and SLA reporting,order_line,Weekly,29453,0.0325,0.0385,1,0,76.6
+EXT011,Support Desk,Support Desk Lead Extract 3,Customer success,Ticket volume and SLA reporting,lead,Weekly,61942,0.0554,0.0331,2,0,73.2
+EXT012,Support Desk,Support Desk Account Day Extract 4,Customer success,Ticket volume and SLA reporting,account_day,Daily,30546,0.0252,0.0333,2,0,75.8
+EXT013,Marketing Automation,Marketing Automation User Day Extract 1,Marketing operations,Campaign and lead funnel reporting,user_day,Daily,22769,0.0483,0.0117,3,0,70.6
+EXT014,Marketing Automation,Marketing Automation Ticket Extract 2,Marketing operations,Campaign and lead funnel reporting,ticket,Weekly,3304,0.0642,0.0311,2,0,69.6
+EXT015,Marketing Automation,Marketing Automation User Day Extract 3,Marketing operations,Campaign and lead funnel reporting,user_day,Daily,40269,0.0284,0.0313,6,0,65.4
+EXT016,Marketing Automation,Marketing Automation User Day Extract 4,Marketing operations,Campaign and lead funnel reporting,user_day,Daily,15747,0.0389,0.035,1,0,73.3
+EXT017,Product Analytics,Product Analytics Account Day Extract 1,Product operations,Usage and activation reporting,account_day,Daily,22974,0.013,0.0187,2,0,79.9
+EXT018,Product Analytics,Product Analytics Account Day Extract 2,Product operations,Usage and activation reporting,account_day,Daily,42106,0.0565,0.0337,4,0,71.5
+EXT019,Product Analytics,Product Analytics Order Line Extract 3,Product operations,Usage and activation reporting,order_line,Daily,10871,0.0753,0.0287,5,0,68.4
+EXT020,Product Analytics,Product Analytics Employee Month Extract 4,Product operations,Usage and activation reporting,employee_month,Daily,57261,0.0685,0.0552,1,0,74.2
+EXT021,HRIS,HRIS Order Line Extract 1,People operations,Headcount and hiring reporting,order_line,Daily,54096,0.079,0.03,1,1,71.7
+EXT022,HRIS,HRIS Account Day Extract 2,People operations,Headcount and hiring reporting,account_day,Daily,31961,0.0548,0.0248,2,0,78.9
+EXT023,HRIS,HRIS Order Line Extract 3,People operations,Headcount and hiring reporting,order_line,Weekly,5917,0.0463,0.0193,2,1,73.5
+EXT024,HRIS,HRIS Account Day Extract 4,People operations,Headcount and hiring reporting,account_day,Daily,63753,0.0834,0.0338,5,0,70.4

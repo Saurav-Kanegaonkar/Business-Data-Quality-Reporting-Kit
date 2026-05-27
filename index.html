@@ -4,51 +4,144 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Business Data Quality Reporting Kit</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="src/styles.css">
 </head>
-<body style="--accent:#0f766e;--bg:#eefdf8">
-  <main class="shell">
-    <header class="hero">
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Workbench navigation">
       <div>
-        <p class="eyebrow">Scorecard / data quality, junior analytics reporting, and dashboard documentation</p>
+        <p class="eyebrow">Portfolio artifact</p>
         <h1>Business Data Quality Reporting Kit</h1>
       </div>
-      <aside>
-        <b>Purpose</b>
-        <span>Turn messy source table-level signals into a ranked operating artifact with recommendations a stakeholder can act on.</span>
-      </aside>
-    </header>
-    <section class="metrics">
-      <article><span>Modeled rows</span><strong>6.0K+</strong><em>source-style</em></article>
-      <article><span>Ranked queue</span><strong>25</strong><em>source tables</em></article>
-      <article><span>Action pool</span><strong>220</strong><em>candidates</em></article>
-      <article><span>Review time</span><strong>-6 hrs</strong><em>weekly</em></article>
-    </section>
-    <section class="main-grid">
-      <article class="panel lead">
-        <p class="eyebrow">Metric ownership</p>
-        <h2>Priority queue</h2>
-        <table>
-          <thead><tr><th>source table</th><th>Signal</th><th>Risk</th><th>Next move</th></tr></thead>
-          <tbody>
-            <tr><td>Segment A</td><td>KPI drift</td><td>High</td><td>Escalate with source check</td></tr>
-            <tr><td>Segment B</td><td>Roadmap opportunity</td><td>Medium</td><td>Test with clear owner</td></tr>
-            <tr><td>Segment C</td><td>Quality gap</td><td>Watch</td><td>Document metric definition</td></tr>
-          </tbody>
-        </table>
-      </article>
-      <article class="panel narrative">
-        <p class="eyebrow">What the analysis says</p>
-        <h2>Recommendations over screenshots</h2>
-        <p>The artifact is built around decisions, not dashboard decoration: each source table feeds a ranked queue, and each queue item resolves into a recommendation.</p>
-        <p>The strongest opportunities appear where performance upside, measurement quality, and operating readiness overlap.</p>
-      </article>
-    </section>
-    <section class="recommendations">
-      <article><b>01</b><h3>Validate</h3><p>Confirm source definitions before scaling the insight into recurring reporting.</p></article>
-      <article><b>02</b><h3>Prioritize</h3><p>Move the highest-value source table segment into the next operating review.</p></article>
-      <article><b>03</b><h3>Automate</h3><p>Convert the queue into a stakeholder-ready digest for repeated decisions.</p></article>
-    </section>
-  </main>
+      <nav>
+        <a href="#readiness">Readiness</a>
+        <a href="#validation">Validation</a>
+        <a href="#handoff">Handoff</a>
+        <a href="#digest">Digest</a>
+      </nav>
+      <div class="sidebar-note">
+        <span>Role focus</span>
+        <strong>Excel, SQL, BI reporting, data cleaning, and stakeholder communication.</strong>
+      </div>
+    </aside>
+
+    <main>
+      <section class="hero" id="readiness">
+        <div class="hero-copy">
+          <p class="eyebrow">Junior data analyst workbench</p>
+          <h2>Validate the data before the dashboard becomes the answer.</h2>
+          <p>Rank recurring reports by source trust, SQL QA results, stakeholder pressure, and publish readiness.</p>
+        </div>
+        <div class="hero-panel">
+          <span>Average readiness</span>
+          <strong id="avg-readiness">--</strong>
+          <p id="hero-summary">Loading reporting queue.</p>
+        </div>
+      </section>
+
+      <section class="metric-grid" aria-label="Reporting summary metrics">
+        <article>
+          <span>Source extracts</span>
+          <strong id="metric-extracts">--</strong>
+          <small>modeled feeds</small>
+        </article>
+        <article>
+          <span>Validation checks</span>
+          <strong id="metric-checks">--</strong>
+          <small>SQL-style QA tests</small>
+        </article>
+        <article>
+          <span>Failed checks</span>
+          <strong id="metric-failures">--</strong>
+          <small>triage required</small>
+        </article>
+        <article>
+          <span>Open requests</span>
+          <strong id="metric-requests">--</strong>
+          <small>stakeholder queue</small>
+        </article>
+      </section>
+
+      <section class="surface">
+        <div class="surface-header">
+          <div>
+            <p class="eyebrow">Surface 01</p>
+            <h2>Reporting Readiness Command Center</h2>
+          </div>
+          <div class="control-group" aria-label="Readiness filters">
+            <button class="filter-chip is-active" data-filter="All">All</button>
+            <button class="filter-chip" data-filter="Power BI">Power BI</button>
+            <button class="filter-chip" data-filter="Excel">Excel</button>
+            <button class="filter-chip" data-filter="Tableau">Tableau</button>
+          </div>
+        </div>
+        <div class="queue" id="certification-queue"></div>
+      </section>
+
+      <section class="split-surface" id="validation">
+        <article class="surface">
+          <div class="surface-header compact">
+            <div>
+              <p class="eyebrow">Surface 02</p>
+              <h2>SQL and Data Quality Validation Lab</h2>
+            </div>
+          </div>
+          <div class="quality-list" id="quality-list"></div>
+        </article>
+        <article class="surface">
+          <div class="surface-header compact">
+            <div>
+              <p class="eyebrow">Query evidence</p>
+              <h2>SQL QA Patterns</h2>
+            </div>
+          </div>
+          <div class="sql-list" id="sql-list"></div>
+        </article>
+      </section>
+
+      <section class="surface" id="handoff">
+        <div class="surface-header">
+          <div>
+            <p class="eyebrow">Surface 03</p>
+            <h2>Excel and BI Handoff</h2>
+          </div>
+          <span class="status-pill" id="confidence-pill">Confidence --</span>
+        </div>
+        <div class="handoff-grid">
+          <div class="pivot-table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Business unit</th>
+                  <th>Source</th>
+                  <th>Variance</th>
+                  <th>Confidence</th>
+                </tr>
+              </thead>
+              <tbody id="pivot-body"></tbody>
+            </table>
+          </div>
+          <div class="request-panel">
+            <h3>Urgent stakeholder requests</h3>
+            <div id="request-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="surface" id="digest">
+        <div class="surface-header">
+          <div>
+            <p class="eyebrow">Surface 04</p>
+            <h2>Stakeholder Digest</h2>
+          </div>
+        </div>
+        <div class="digest-grid" id="digest-grid"></div>
+      </section>
+    </main>
+  </div>
+  <script src="src/app.js" type="module"></script>
 </body>
 </html>

@@ -1,0 +1,9 @@
+{
+  "total_extracts": 24,
+  "total_checks": 864,
+  "failed_checks": 148,
+  "critical_checks": 24,
+  "open_requests": 31,
+  "avg_readiness": 68.3,
+  "avg_confidence": 64.8
+}

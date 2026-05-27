@@ -1,0 +1,49 @@
+request_id,report_id,report_name,business_unit,requested_output,request_type,business_question,priority,status,due_date,days_until_due,stakeholder
+REQ001,REP007,Executive KPI pack,Leadership,Power BI,Ad hoc pull,Certified KPI summary for weekly review,P2,Blocked,2026-06-18,22,Leadership stakeholder 3
+REQ002,REP008,Renewal risk workbook,Customer success,Excel,Refresh defect,Renewal risk indicators and action owners,P3,New,2026-06-18,22,Customer success stakeholder 3
+REQ003,REP004,Campaign performance recap,Marketing,Power BI,Metric definition,Lead conversion and cost per qualified lead,P1,In QA,2026-06-12,16,Marketing stakeholder 2
+REQ004,REP001,Weekly revenue pulse,Finance,Excel,Stakeholder readout,Revenue variance by segment,P2,Ready,2026-06-05,9,Finance stakeholder 4
+REQ005,REP005,Product activation dashboard,Product,Tableau,Excel export,Activation and retention by cohort,P2,In QA,2026-05-29,2,Product stakeholder 2
+REQ006,REP008,Renewal risk workbook,Customer success,Excel,Stakeholder readout,Renewal risk indicators and action owners,P3,In QA,2026-06-10,14,Customer success stakeholder 4
+REQ007,REP008,Renewal risk workbook,Customer success,Excel,Metric definition,Renewal risk indicators and action owners,P2,Ready,2026-05-30,3,Customer success stakeholder 5
+REQ008,REP008,Renewal risk workbook,Customer success,Excel,Stakeholder readout,Renewal risk indicators and action owners,P2,Shipped,2026-05-31,4,Customer success stakeholder 1
+REQ009,REP001,Weekly revenue pulse,Finance,Excel,New dashboard,Revenue variance by segment,P2,Shipped,2026-05-24,-3,Finance stakeholder 4
+REQ010,REP003,Customer support SLA,Customer success,Tableau,Metric definition,SLA miss and backlog trend,P1,New,2026-06-03,7,Customer success stakeholder 5
+REQ011,REP008,Renewal risk workbook,Customer success,Excel,Excel export,Renewal risk indicators and action owners,P2,New,2026-06-12,16,Customer success stakeholder 4
+REQ012,REP008,Renewal risk workbook,Customer success,Excel,New dashboard,Renewal risk indicators and action owners,P2,New,2026-05-21,-6,Customer success stakeholder 1
+REQ013,REP005,Product activation dashboard,Product,Tableau,Stakeholder readout,Activation and retention by cohort,P3,New,2026-06-07,11,Product stakeholder 4
+REQ014,REP003,Customer support SLA,Customer success,Tableau,Metric definition,SLA miss and backlog trend,P2,Shipped,2026-05-26,-1,Customer success stakeholder 2
+REQ015,REP005,Product activation dashboard,Product,Tableau,Ad hoc pull,Activation and retention by cohort,P2,In QA,2026-06-11,15,Product stakeholder 4
+REQ016,REP008,Renewal risk workbook,Customer success,Excel,Stakeholder readout,Renewal risk indicators and action owners,P2,Shipped,2026-06-04,8,Customer success stakeholder 1
+REQ017,REP001,Weekly revenue pulse,Finance,Excel,Refresh defect,Revenue variance by segment,P2,In QA,2026-05-25,-2,Finance stakeholder 1
+REQ018,REP001,Weekly revenue pulse,Finance,Excel,Stakeholder readout,Revenue variance by segment,P3,New,2026-05-30,3,Finance stakeholder 3
+REQ019,REP002,Sales pipeline coverage,Sales,Power BI,Stakeholder readout,Pipeline coverage and aging,P3,In QA,2026-05-22,-5,Sales stakeholder 5
+REQ020,REP008,Renewal risk workbook,Customer success,Excel,Ad hoc pull,Renewal risk indicators and action owners,P1,New,2026-06-06,10,Customer success stakeholder 5
+REQ021,REP001,Weekly revenue pulse,Finance,Excel,Metric definition,Revenue variance by segment,P2,Shipped,2026-05-31,4,Finance stakeholder 5
+REQ022,REP003,Customer support SLA,Customer success,Tableau,Excel export,SLA miss and backlog trend,P2,Shipped,2026-06-14,18,Customer success stakeholder 2
+REQ023,REP007,Executive KPI pack,Leadership,Power BI,Stakeholder readout,Certified KPI summary for weekly review,P3,In QA,2026-06-10,14,Leadership stakeholder 1
+REQ024,REP006,Hiring capacity tracker,People operations,Excel,New dashboard,Open role aging and interview throughput,P2,New,2026-05-23,-4,People operations stakeholder 3
+REQ025,REP007,Executive KPI pack,Leadership,Power BI,Refresh defect,Certified KPI summary for weekly review,P2,New,2026-06-09,13,Leadership stakeholder 4
+REQ026,REP004,Campaign performance recap,Marketing,Power BI,Metric definition,Lead conversion and cost per qualified lead,P2,Ready,2026-06-11,15,Marketing stakeholder 5
+REQ027,REP007,Executive KPI pack,Leadership,Power BI,Metric definition,Certified KPI summary for weekly review,P2,Ready,2026-05-25,-2,Leadership stakeholder 1
+REQ028,REP002,Sales pipeline coverage,Sales,Power BI,Stakeholder readout,Pipeline coverage and aging,P3,New,2026-06-06,10,Sales stakeholder 2
+REQ029,REP007,Executive KPI pack,Leadership,Power BI,Ad hoc pull,Certified KPI summary for weekly review,P1,In QA,2026-06-09,13,Leadership stakeholder 4
+REQ030,REP006,Hiring capacity tracker,People operations,Excel,Refresh defect,Open role aging and interview throughput,P1,New,2026-06-06,10,People operations stakeholder 4
+REQ031,REP007,Executive KPI pack,Leadership,Power BI,New dashboard,Certified KPI summary for weekly review,P2,New,2026-05-26,-1,Leadership stakeholder 5
+REQ032,REP006,Hiring capacity tracker,People operations,Excel,New dashboard,Open role aging and interview throughput,P2,New,2026-06-13,17,People operations stakeholder 5
+REQ033,REP004,Campaign performance recap,Marketing,Power BI,Ad hoc pull,Lead conversion and cost per qualified lead,P1,Ready,2026-05-30,3,Marketing stakeholder 3
+REQ034,REP005,Product activation dashboard,Product,Tableau,Ad hoc pull,Activation and retention by cohort,P1,New,2026-06-20,24,Product stakeholder 4
+REQ035,REP005,Product activation dashboard,Product,Tableau,Metric definition,Activation and retention by cohort,P2,Ready,2026-06-19,23,Product stakeholder 4
+REQ036,REP004,Campaign performance recap,Marketing,Power BI,Refresh defect,Lead conversion and cost per qualified lead,P2,New,2026-06-18,22,Marketing stakeholder 3
+REQ037,REP007,Executive KPI pack,Leadership,Power BI,Stakeholder readout,Certified KPI summary for weekly review,P2,Blocked,2026-06-10,14,Leadership stakeholder 5
+REQ038,REP003,Customer support SLA,Customer success,Tableau,Metric definition,SLA miss and backlog trend,P3,In QA,2026-06-08,12,Customer success stakeholder 4
+REQ039,REP006,Hiring capacity tracker,People operations,Excel,Ad hoc pull,Open role aging and interview throughput,P3,Shipped,2026-05-31,4,People operations stakeholder 4
+REQ040,REP004,Campaign performance recap,Marketing,Power BI,Refresh defect,Lead conversion and cost per qualified lead,P3,In QA,2026-06-09,13,Marketing stakeholder 3
+REQ041,REP002,Sales pipeline coverage,Sales,Power BI,Stakeholder readout,Pipeline coverage and aging,P2,Ready,2026-06-01,5,Sales stakeholder 5
+REQ042,REP001,Weekly revenue pulse,Finance,Excel,Ad hoc pull,Revenue variance by segment,P2,Shipped,2026-06-18,22,Finance stakeholder 1
+REQ043,REP007,Executive KPI pack,Leadership,Power BI,Ad hoc pull,Certified KPI summary for weekly review,P2,New,2026-06-20,24,Leadership stakeholder 2
+REQ044,REP007,Executive KPI pack,Leadership,Power BI,Refresh defect,Certified KPI summary for weekly review,P3,New,2026-06-13,17,Leadership stakeholder 5
+REQ045,REP007,Executive KPI pack,Leadership,Power BI,Ad hoc pull,Certified KPI summary for weekly review,P3,Blocked,2026-06-15,19,Leadership stakeholder 5
+REQ046,REP002,Sales pipeline coverage,Sales,Power BI,Ad hoc pull,Pipeline coverage and aging,P2,Ready,2026-05-26,-1,Sales stakeholder 2
+REQ047,REP001,Weekly revenue pulse,Finance,Excel,Refresh defect,Revenue variance by segment,P2,Shipped,2026-06-14,18,Finance stakeholder 1
+REQ048,REP001,Weekly revenue pulse,Finance,Excel,Excel export,Revenue variance by segment,P2,In QA,2026-05-26,-1,Finance stakeholder 5
